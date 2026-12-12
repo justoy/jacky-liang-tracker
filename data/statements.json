@@ -420,6 +420,18 @@
   "added": "2026-12-12"
  },
  {
+  "official_id": "M001241",
+  "name": "Dave Min",
+  "date": "2026-12-08",
+  "platform": "X",
+  "url": "https://x.com/CongressMin/status/2130457866125373919",
+  "source_url": null,
+  "quote": "Jacky Liang could have been me. It could have been my dad. It could have been anybody. I am heartbroken by the senseless murder of a husband and father who was simply trying to get home after an 11-hour shift at work.",
+  "confidence": "high",
+  "notes": "Found by scan_x_timelines.py; verified via api.fxtwitter.com. Posted 2026-12-09 00:21 UTC = Dec 8 PT/ET evening.",
+  "added": "2026-12-12"
+ },
+ {
   "official_id": "gov-CA",
   "name": "Gavin Newsom",
   "date": "2026-12-08",
