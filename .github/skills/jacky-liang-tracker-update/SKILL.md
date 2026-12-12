@@ -83,6 +83,12 @@ Repo: https://github.com/justoy/jacky-liang-tracker (site: https://justoy.github
 
 9. **Report** to the user: issues triaged, new statements (name, office, state, link), totals, and notable gaps (e.g. NY/NJ delegation members still with no statement).
 
+## Unattended mode (Raspberry Pi cron)
+`scripts/daily_update.sh` runs this skill daily at 08:00 PT on `justoy@raspberrypi` (clone: `~/workspace/jacky-liang-tracker`, logs + session transcripts: `~/.local/state/jacky-liang-tracker/`). When `JL_AUTOMATED=1`:
+- skip step 7's web server and step 8 entirely — don't commit or push; the wrapper validates with `build_site.py`, then commits and pushes `data/` + `site/`;
+- edit only `data/` (plus generated `site/data.js`, `site/zip.js`); never ask questions.
+Failures open/comment a GitHub issue labelled `automation`; the next successful run closes it. Check status with `ssh justoy@raspberrypi 'tail -n 30 ~/.local/state/jacky-liang-tracker/$(TZ=America/New_York date +%F).log'`.
+
 ## Rules
 - Accuracy over coverage: a wrong "spoke" entry damages credibility. Never fabricate URLs or quotes.
 - "No statement found" ≠ "refused". Keep neutral, non-partisan wording in data and notes.
