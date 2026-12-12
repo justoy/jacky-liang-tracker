@@ -22,3 +22,4 @@
 
 ## 2026-12-12 — Google per-official pass (in progress)
 - Added: Rep. Ken Calvert (CA-41) — X 2026-12-09.
+- Added: Rep. Mark Takano (CA-39) — Facebook/Instagram ~2026-12-07.
