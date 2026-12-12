@@ -100,7 +100,7 @@ Repo: https://github.com/justoy/jacky-liang-tracker (site: https://justoy.github
 9. **Report** to the user: issues triaged, new statements (name, office, state, link), totals, and notable gaps (e.g. NY/NJ delegation members still with no statement).
 
 ## Unattended mode (daily automation)
-A scheduled Copilot app automation on the maintainer's machine runs this skill every morning in the local clone of this repo (autopilot, new session each run). When running unattended:
+A cron job on the maintainer's always-on machine runs `scripts/run_daily.sh` every morning, which starts Copilot CLI with this skill in the local clone (`scripts/run_daily.sh --check` verifies prerequisites; logs and session transcripts go to `~/.local/state/jacky-liang-tracker/`). When running unattended:
 - never ask questions — make reasonable decisions and note them in `data/changelog.md`;
 - skip the step 7 web server (just run `build_site.py` + `verify_statements.py`);
 - before step 1 run `git pull --ff-only`; if the working tree is dirty with changes you didn't make, stop and report instead of committing them;

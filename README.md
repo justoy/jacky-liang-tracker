@@ -17,6 +17,7 @@ scripts/scan_official_sites.py  scan official press pages for mentions -> scan_c
 scripts/verify_statements.py    re-check every statement link (X / Bluesky / web)
 scripts/search_x_api.py         search officials' X posts via the official X API (token in ~/.config/jacky/x_bearer)
 scripts/scan_x_timelines.py     fallback: scan recent X posts via the public timeline (no login, slow)
+scripts/run_daily.sh            unattended daily run (cron)
 scripts/verify_leads.py         resolve + verify search-engine leads (Google redirect links, X, Facebook)
 scripts/build_site.py       validate statements + generate site/data.js, site/zip.js
 site/                       static website (deploy this folder)
@@ -32,7 +33,7 @@ cd site && python3 -m http.server 8765  # open http://localhost:8765
 `site/` also works when opened directly as a file (`site/index.html`).
 
 ## Daily update
-Automated: a Copilot app automation on the maintainer's Mac runs the skill every morning (research, verify, build, commit, push).
+Automated: a cron job runs `scripts/run_daily.sh` every morning (Copilot CLI + the skill: research, verify, build, commit, push). `scripts/run_daily.sh --check` verifies prerequisites.
 Manual: ask the agent “用 jacky-liang-tracker-update skill 更新网站” — see `.github/skills/jacky-liang-tracker-update/SKILL.md`.
 
 ## Deploy
