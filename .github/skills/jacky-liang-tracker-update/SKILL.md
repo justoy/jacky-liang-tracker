@@ -5,7 +5,7 @@ description: Daily update of the Jacky Liang (梁杰财) statement tracker websi
 
 # Jacky Liang tracker — daily update
 
-Project root: the folder containing `scripts/`, `data/`, `site/` (default `/Users/user/workspace/jacky`). Run all commands from there. Python 3.10+, stdlib only; `curl` required.
+Project root: the folder containing `scripts/`, `data/`, `site/` (the root of the `justoy/jacky-liang-tracker` clone). Run all commands from there. Python 3.10+, stdlib only; `curl` required.
 
 ## Files
 | Path | Role |
@@ -100,7 +100,7 @@ Repo: https://github.com/justoy/jacky-liang-tracker (site: https://justoy.github
 9. **Report** to the user: issues triaged, new statements (name, office, state, link), totals, and notable gaps (e.g. NY/NJ delegation members still with no statement).
 
 ## Unattended mode (daily automation)
-A Copilot app automation on the Mac runs this skill every morning in `/Users/user/workspace/jacky` (autopilot, new session each run). When running unattended:
+A Copilot app automation on the Mac runs this skill every morning in the local clone of this repo (autopilot, new session each run). When running unattended:
 - never ask questions — make reasonable decisions and note them in `data/changelog.md`;
 - skip the step 7 web server (just run `build_site.py` + `verify_statements.py`);
 - before step 1 run `git pull --ff-only`; if the working tree is dirty with changes you didn't make, stop and report instead of committing them;
