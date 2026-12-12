@@ -15,7 +15,6 @@ data/changelog.md           update log
 scripts/build_officials.py  download rosters + ZIP data -> officials.json, zip_index.json
 scripts/scan_official_sites.py  scan official press pages for mentions -> scan_candidates.json
 scripts/verify_statements.py    re-check every statement link (X / Bluesky / web)
-scripts/daily_update.sh         unattended daily run (cron on the Raspberry Pi)
 scripts/build_site.py       validate statements + generate site/data.js, site/zip.js
 site/                       static website (deploy this folder)
 .github/skills/jacky-liang-tracker-update/  agent skill for the daily update
@@ -30,7 +29,7 @@ cd site && python3 -m http.server 8765  # open http://localhost:8765
 `site/` also works when opened directly as a file (`site/index.html`).
 
 ## Daily update
-Automated: a cron job on the Raspberry Pi runs `scripts/daily_update.sh` every day at 08:00 PT (Copilot CLI + the skill, then validate, commit, push). Failures open a GitHub issue labelled `automation`.
+Automated: a Copilot app automation on the maintainer's Mac runs the skill every morning (research, verify, build, commit, push).
 Manual: ask the agent “用 jacky-liang-tracker-update skill 更新网站” — see `.github/skills/jacky-liang-tracker-update/SKILL.md`.
 
 ## Deploy
