@@ -43,12 +43,20 @@ Repo: https://github.com/justoy/jacky-liang-tracker (site: https://justoy.github
    ```
    Open `data/scan_candidates.json`; for every hit with `"level": "strong"` and `"already_recorded": false`, fetch the link and verify. Skim `"weak"` hits (e.g. "subway attack", "anti-Asian hate") — record only if the text clearly refers to Liang. Sites behind bot protection show up in `unreachable`; that's expected.
 
+2b. **Scan X timelines (no login)** — finds X-only posts that web search can't see:
+   ```bash
+   python3 scripts/scan_x_timelines.py            # officials without a statement; ~1 account / 30 s (X allows ~30 req / 15 min)
+   python3 scripts/scan_x_timelines.py --only ID1,ID2   # quick check of specific officials
+   ```
+   Each timeline holds the account's latest ~20 posts (`coverage` in the output shows how far back each one reaches). Review `data/x_candidates.json` hits with `"level": "strong"` and `"already_recorded": false`. For a full pass (~5 h) start it in the background at the beginning of the run and check results at the end; if time is short, scan NY/NJ/CA + officials named in new events only.
+
 3. **Web research** for statements since the last update (`data/meta.json` → `updated`, minus 1 day for overlap). Launch parallel `general-purpose` sub-agents, each given the full text of `references/research-brief.md` plus:
    - SCOPE (suggested split): (a) all 100 Senators; (b) House members from NY, NJ, CA + CAPAC members + House leadership; (c) all other House members; (d) all 50 Governors.
    - SINCE date, and OUTPUT path in the session files folder (not the project), e.g. `<session>/files/research/<scope>.json`.
    - Path to `data/officials.json` for IDs and `data/statements.json` to skip known URLs.
    - Plus one extra agent for the **per-official pass** (see brief): every official without a statement in NY, NJ and CA, and every participant of any new group event (floor moment of silence, joint letters, rallies). Rotate other states over the week (e.g. by weekday) so every official gets a targeted check at least weekly.
    For a quick check (few new events expected) one agent covering all scopes is fine.
+   Google (unlike the built-in web search) indexes X and Facebook posts: `<x handle> "Jacky Liang"` finds them. If a browser canvas is available, run such queries on google.com at ≤ 1 per minute and stop at the first captcha; Google's result links (`/goto?url=` / `/url?q=`) expire within minutes, so resolve them immediately (`python3 scripts/verify_leads.py leads.json` resolves + verifies). Never log in to X or use anyone's account.
    Known blind spot: X/Facebook posts aren't searchable without login, so visitor reports (step 0) are an important source — never treat "no statement found" as proof of silence.
 
 4. **Verify and merge.** For each candidate:

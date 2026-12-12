@@ -15,6 +15,8 @@ data/changelog.md           update log
 scripts/build_officials.py  download rosters + ZIP data -> officials.json, zip_index.json
 scripts/scan_official_sites.py  scan official press pages for mentions -> scan_candidates.json
 scripts/verify_statements.py    re-check every statement link (X / Bluesky / web)
+scripts/scan_x_timelines.py     scan officials' recent X posts via the public timeline (no login)
+scripts/verify_leads.py         resolve + verify search-engine leads (Google redirect links, X, Facebook)
 scripts/build_site.py       validate statements + generate site/data.js, site/zip.js
 site/                       static website (deploy this folder)
 .github/skills/jacky-liang-tracker-update/  agent skill for the daily update
