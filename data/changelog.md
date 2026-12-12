@@ -19,3 +19,6 @@
 - Added: Rep. Nick LaLota X post (in addition to Facebook); Rep. Tom Suozzi personal-account X post.
 - Not added: Rep. Andrew Garbarino — the submitted link is Rep. LaLota's Facebook page; no Garbarino statement found yet.
 - Kept: Rep. Pat Ryan (listed there as "no comment") — Dec 4 post from his own @PatRyanUC account, verified.
+
+## 2026-12-12 — Google per-official pass (in progress)
+- Added: Rep. Ken Calvert (CA-41) — X 2026-12-09.

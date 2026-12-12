@@ -588,6 +588,18 @@
   "added": "2026-12-12"
  },
  {
+  "official_id": "C000059",
+  "name": "Ken Calvert",
+  "date": "2026-12-09",
+  "platform": "X",
+  "url": "https://x.com/KenCalvert/status/2130812464363450657",
+  "source_url": null,
+  "quote": "We have to value the lives and safety of people, like Jie Cai \"Jacky\" Liang, in our communities. Those responsible for this reprehensible attack must held to account.",
+  "confidence": "high",
+  "notes": "Found via Google search of handle + keyword; verified via syndication timeline + api.fxtwitter.com.",
+  "added": "2026-12-12"
+ },
+ {
   "official_id": "S001231",
   "name": "Lateefah Simon",
   "date": "2026-12-09",

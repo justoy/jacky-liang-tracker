@@ -3,7 +3,7 @@
 
 X allows ~30 timeline requests per 15 minutes per IP (headers x-rate-limit-*). This script paces
 itself from those headers and sleeps until the window resets, so a full pass over ~570 accounts
-takes ~5 hours — run it overnight (scripts/daily_update.sh does). Each timeline holds only the
+takes ~5 hours — run it overnight (launchd job, see SKILL.md). Each timeline holds only the
 account's most recent ~20 posts, so a daily pass catches new posts, not old backlog.
 
 Output: data/x_candidates.json (leads to verify; never edits statements.json).
@@ -75,6 +75,16 @@ def tweets_from(body: str) -> list:
     return out
 
 
+def oldest(tweets: list) -> str | None:
+    dates = []
+    for t in tweets:
+        try:
+            dates.append(datetime.strptime(t["created_at"], "%a %b %d %H:%M:%S %z %Y"))
+        except (TypeError, ValueError):
+            pass
+    return min(dates).date().isoformat() if dates else None
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only")
@@ -105,6 +115,8 @@ def main() -> None:
                 break
         tweets = tweets_from(body) if status == 200 else []
         out["scanned"] += 1
+        out.setdefault("coverage", {})[o["x"]] = {
+            "n": len(tweets), "oldest": oldest(tweets)}
         if not tweets:
             out["empty_or_failed"].append({"id": o["id"], "handle": o["x"], "http": status})
         for tw in tweets:
