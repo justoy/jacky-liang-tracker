@@ -43,7 +43,13 @@ Repo: https://github.com/justoy/jacky-liang-tracker (site: https://justoy.github
    ```
    Open `data/scan_candidates.json`; for every hit with `"level": "strong"` and `"already_recorded": false`, fetch the link and verify. Skim `"weak"` hits (e.g. "subway attack", "anti-Asian hate") — record only if the text clearly refers to Liang. Sites behind bot protection show up in `unreachable`; that's expected.
 
-2b. **Scan X timelines (no login)** — finds X-only posts that web search can't see:
+2a. **Search X with the official API (primary X source)** — token in `~/.config/jacky/x_bearer` (never copy it into the repo or print it):
+   ```bash
+   python3 scripts/search_x_api.py --all --since <meta.updated minus 1 day>   # ~13 batched queries, cents per run
+   ```
+   Pay-per-use ($0.005 per post returned); covers every official's X handle. Review `data/x_api_candidates.json` entries with `"already_recorded": false`: verify (step 4), quote verbatim, record even if the post is critical of other officials (the site records statements, not stance). Near-duplicate reposts: keep one. If the token file is missing or the API returns 401/402/403, note it in the changelog and fall back to 2b.
+
+2b. **Scan X timelines (no login, fallback only)** — slow (X throttles to a few requests per 15 min):
    ```bash
    python3 scripts/scan_x_timelines.py            # officials without a statement; ~1 account / 30 s (X allows ~30 req / 15 min)
    python3 scripts/scan_x_timelines.py --only ID1,ID2   # quick check of specific officials
