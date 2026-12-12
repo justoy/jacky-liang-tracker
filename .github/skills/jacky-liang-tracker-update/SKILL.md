@@ -47,7 +47,9 @@ Repo: https://github.com/justoy/jacky-liang-tracker (site: https://justoy.github
    - SCOPE (suggested split): (a) all 100 Senators; (b) House members from NY, NJ, CA + CAPAC members + House leadership; (c) all other House members; (d) all 50 Governors.
    - SINCE date, and OUTPUT path in the session files folder (not the project), e.g. `<session>/files/research/<scope>.json`.
    - Path to `data/officials.json` for IDs and `data/statements.json` to skip known URLs.
+   - Plus one extra agent for the **per-official pass** (see brief): every official without a statement in NY, NJ and CA, and every participant of any new group event (floor moment of silence, joint letters, rallies). Rotate other states over the week (e.g. by weekday) so every official gets a targeted check at least weekly.
    For a quick check (few new events expected) one agent covering all scopes is fine.
+   Known blind spot: X/Facebook posts aren't searchable without login, so visitor reports (step 0) are an important source — never treat "no statement found" as proof of silence.
 
 4. **Verify and merge.** For each candidate:
    - Fetch the URL (or `source_url` for X posts) and confirm it is about Jacky Liang, by that official, with that date. Reject anything unverifiable, invented-looking, or merely generic.

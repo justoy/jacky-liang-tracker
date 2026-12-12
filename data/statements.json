@@ -36,6 +36,18 @@
   "added": "2026-12-12"
  },
  {
+  "official_id": "T000478",
+  "name": "Claudia Tenney",
+  "date": "2026-12-04",
+  "platform": "X",
+  "url": "https://x.com/RepTenney/status/2128895280737050896",
+  "source_url": "https://www.friendsofjackyliang.com/",
+  "quote": "New Yorkers are only safe when the people who nearly beat a hardworking father to death on the subway actually stay locked up for a long time.",
+  "confidence": "high",
+  "notes": "Quote-post of Gov. Hochul's post about Liang; criticizes Hochul's policies. Verified via api.fxtwitter.com (2026-12-04 16:52 UTC).",
+  "added": "2026-12-12"
+ },
+ {
   "official_id": "J000294",
   "name": "Hakeem S. Jeffries",
   "date": "2026-12-04",
@@ -57,6 +69,18 @@
   "quote": "My prayers are with Liang Jie Cai’s family and the entire Bensonhurst Chinese community. All New Yorkers deserve to be safe in our city.",
   "confidence": "high",
   "notes": "Posted from her @gillibrandny account (not @SenGillibrand). Tweet text verified via X syndication API; also listed by friendsofjackyliang.com tracker.",
+  "added": "2026-12-12"
+ },
+ {
+  "official_id": "R000579",
+  "name": "Patrick Ryan",
+  "date": "2026-12-04",
+  "platform": "X",
+  "url": "https://x.com/PatRyanUC/status/2129026728773255514",
+  "source_url": "https://www.friendsofjackyliang.com/",
+  "quote": "Violence has no place in our subways, our state, or our country. I stand with the Asian American community... May Jacky rest in peace.",
+  "confidence": "high",
+  "notes": "Posted from personal/campaign account @PatRyanUC (not @RepPatRyanNY), quoting ABC's report of Liang's death. Verified via api.fxtwitter.com (2026-12-05 01:35 UTC = Dec 4 ET).",
   "added": "2026-12-12"
  },
  {
@@ -252,6 +276,18 @@
   "added": "2026-12-12"
  },
  {
+  "official_id": "L000599",
+  "name": "Michael Lawler",
+  "date": "2026-12-07",
+  "platform": "X",
+  "url": "https://x.com/lawler4ny/status/2130068544012374075",
+  "source_url": "https://www.friendsofjackyliang.com/",
+  "quote": "I’m outraged by the brutal killing of Jacky Liang in New York City. He was a Brooklyn chef, a husband, and a father who was on his way home from work the night before Thanksgiving.",
+  "confidence": "high",
+  "notes": "Posted from campaign account @lawler4ny; also calls for overhaul of NY criminal justice system. Verified via api.fxtwitter.com (2026-12-07 22:34 UTC).",
+  "added": "2026-12-12"
+ },
+ {
   "official_id": "M000317",
   "name": "Nicole Malliotakis",
   "date": "2026-12-07",
@@ -300,6 +336,18 @@
   "added": "2026-12-12"
  },
  {
+  "official_id": "S001201",
+  "name": "Thomas R. Suozzi",
+  "date": "2026-12-07",
+  "platform": "X",
+  "url": "https://x.com/RepTomSuozzi/status/2130011073977680280",
+  "source_url": "https://www.friendsofjackyliang.com/",
+  "quote": "I am horrified and outraged by the senseless killing of Jacky Liang, a hardworking chef, husband, and father. No one should fear for their life riding the subway.",
+  "confidence": "high",
+  "notes": "Official account @RepTomSuozzi; verified via api.fxtwitter.com (posted 2026-12-07 18:46 UTC).",
+  "added": "2026-12-12"
+ },
+ {
   "official_id": "E000297",
   "name": "Adriano Espaillat",
   "date": "2026-12-08",
@@ -309,6 +357,18 @@
   "quote": "We are devastated by the murder of Jie Cai ‘Jacky’ Liang, a beloved father, husband, son and immigrant who, like so many New Yorkers, was simply trying to get home after a long shift at work.",
   "confidence": "high",
   "notes": "Co-signer (as CHC Chair) of Joint Tri-Caucus Statement with Meng and Clarke; joined Dec 8 floor moment of silence.",
+  "added": "2026-12-12"
+ },
+ {
+  "official_id": "M001246",
+  "name": "Analilia Mejia",
+  "date": "2026-12-08",
+  "platform": "X",
+  "url": "https://x.com/RepAnalilia/status/2130391959839633806",
+  "source_url": "https://www.friendsofjackyliang.com/",
+  "quote": "Liang Jie Cai was a loving husband, father, and community member, and he should still be with us... I condemn this horrific and senseless act of violence.",
+  "confidence": "high",
+  "notes": "Official account (with photo). Verified via api.fxtwitter.com (2026-12-08 19:59 UTC).",
   "added": "2026-12-12"
  },
  {
@@ -609,6 +669,18 @@
   "quote": "Jacky deserves justice, but justice also means preventing the next family from suffering the pain. It means safer subways, accessible mental health services, and youth programs",
   "confidence": "high",
   "notes": "1-minute speech 'Remembering Jie Cai Jacky Liang' (Cong. Record H6850). CAPAC Second Vice Chair.",
+  "added": "2026-12-12"
+ },
+ {
+  "official_id": "G000583",
+  "name": "Josh Gottheimer",
+  "date": "2026-12-10",
+  "platform": "X",
+  "url": "https://x.com/RepJoshG/status/2131149772535030221",
+  "source_url": "https://www.friendsofjackyliang.com/",
+  "quote": "Jacky Liang worked 11-hour shifts to support his family. He never made it home. #TeamGottheimer went to the vigil to honor his memory and stand with the AAPI community.",
+  "confidence": "high",
+  "notes": "Official account; staff attended a vigil (with photo). Verified via api.fxtwitter.com (2026-12-10 22:11 UTC).",
   "added": "2026-12-12"
  },
  {

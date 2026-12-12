@@ -18,7 +18,11 @@ Search strategy (use web_search + web_fetch; run many queries):
 - Local rally coverage by city/state — it names officials who spoke or sent statements.
 - Chinese-language media (World Journal 世界日报 worldjournal.com, Sing Tao 星岛, 侨报 uschinapress): "梁杰财 议员", "梁傑財 議員", "梁杰财 州长", "梁杰财 参议员", "梁杰财 众议员".
 - X pages usually can't be fetched. If an article quotes/embeds a post, record the post URL (x.com/<handle>/status/<id>) if visible; otherwise use the article URL with confidence "medium".
-- Verify each URL by fetching it when possible. NEVER invent URLs, dates or quotes. A vague mention ("thoughts with NYC") only counts if it clearly refers to Liang's killing.
+- **Per-official pass (required for priority officials):** keyword sweeps miss posts that exist ONLY on X or Facebook (e.g. Rep. Laura Gillen's X post and Rep. Nick LaLota's Facebook post after the Dec 8 House floor moment of silence were missed on day 1). For every in-scope official without a recorded statement in priority states (NY, NJ, CA, plus anyone who attended a group event), search by name: `"<full name>" "Jacky Liang"`, `site:x.com/<x handle> Liang`, `site:facebook.com/<facebook page> Liang`, `"<name>" 梁杰财`. Handles/pages are in `data/officials.json` (`x`, `facebook`).
+- **Lead source:** https://friendsofjackyliang.com compiles officials' first comments with X links — use it for leads, but verify every post yourself.
+- **Event expansion:** when a group event happens (floor moment of silence, joint letter, rally, caucus statement), find who took part and check each participant individually — participants very often post about it on their own accounts.
+- X post text without login: `curl -s https://api.fxtwitter.com/<handle>/status/<id>`. Facebook post: fetch the URL and read `og:title` (page owner!) and `og:description` (text). X timelines can't be listed without login (syndication endpoint is rate-limited).
+- Verify each URL by fetching it when possible. Always confirm the account/page OWNER matches the official (a post on facebook.com/replalota is LaLota's, whoever it mentions). NEVER invent URLs, dates or quotes. A vague mention ("thoughts with NYC") only counts if it clearly refers to Liang's killing.
 
 ## Output
 Write a JSON array to the OUTPUT path. Each object:
