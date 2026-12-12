@@ -27,3 +27,4 @@
 
 ## 2026-12-12 — official X API backfill (full-archive search, 13 batched queries, ~$0.06)
 - Added (X): Gov. Bob Ferguson (WA), Gov. Ned Lamont (CT), Gov. Maura Healey (MA), Gov. Mikie Sherrill (NJ), Sen. Bernie Moreno (OH), Rep. Jamie Raskin (MD-8), Rep. Russell Fry (SC-7), Rep. William Timmons (SC-4).
+- Added: Rep. Lance Gooden (TX-5) — X 2026-12-09 (X API with extra handles list: personal/missing accounts for 21 officials).

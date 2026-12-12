@@ -2,6 +2,7 @@
 """Search officials' X posts about Jacky Liang with the official X API (pay-per-use, app-only Bearer token).
 
 Token: ~/.config/jacky/x_bearer (chmod 600) or env X_BEARER_TOKEN. Never commit it.
+Covers each official's roster handle plus extra handles in data/extra_x_handles.json.
 Batches ~20 accounts per query:  (<keywords>) (from:a OR from:b ...) -is:retweet
 Uses full-archive search (/2/tweets/search/all) since the case began; falls back to recent search (7 days)
 if the account lacks full-archive access. Cost is per post returned, so queries with no matches are ~free.
@@ -71,7 +72,9 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--out", default=str(ROOT / "data" / "x_api_candidates.json"))
     args = ap.parse_args()
-    officials = [o for o in json.loads((ROOT / "data" / "officials.json").read_text()) if o.get("x")]
+    officials = json.loads((ROOT / "data" / "officials.json").read_text())
+    extra_path = ROOT / "data" / "extra_x_handles.json"  # curated personal/campaign/missing handles: {id: [handles]}
+    extra = json.loads(extra_path.read_text()) if extra_path.exists() else {}
     statements = json.loads((ROOT / "data" / "statements.json").read_text())
     have = {s["official_id"] for s in statements}
     known = {s["url"].rstrip("/").split("/")[-1] for s in statements if "/status/" in s["url"]}
@@ -80,7 +83,10 @@ def main() -> None:
         officials = [o for o in officials if o["id"] in keep]
     elif not args.all:
         officials = [o for o in officials if o["id"] not in have]
-    by_handle = {o["x"].lower(): o for o in officials}
+    by_handle = {}
+    for o in officials:
+        for h in ([o["x"]] if o.get("x") else []) + extra.get(o["id"], []):
+            by_handle[h.lower()] = o
     queries = batches(sorted(by_handle))
     print(f"{len(by_handle)} accounts -> {len(queries)} queries", flush=True)
     if args.dry_run:

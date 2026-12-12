@@ -660,6 +660,18 @@
   "added": "2026-12-12"
  },
  {
+  "official_id": "G000589",
+  "name": "Lance Gooden",
+  "date": "2026-12-09",
+  "platform": "X",
+  "url": "https://x.com/Lancegooden/status/2130711777256321383",
+  "source_url": null,
+  "quote": "Jacky Liang was killed on NYC public transit, and @CNN somehow found a way to blame President Trump. How about asking why New York’s leaders continue to put criminals ahead of law-abiding Americans with their soft-on-crime policies?",
+  "confidence": "high",
+  "notes": "Found via X API (handle from data/extra_x_handles.json; roster has no X handle for him); verified via api.fxtwitter.com.",
+  "added": "2026-12-12"
+ },
+ {
   "official_id": "S001231",
   "name": "Lateefah Simon",
   "date": "2026-12-09",

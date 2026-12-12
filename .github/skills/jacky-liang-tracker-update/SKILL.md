@@ -47,7 +47,7 @@ Repo: https://github.com/justoy/jacky-liang-tracker (site: https://justoy.github
    ```bash
    python3 scripts/search_x_api.py --all --since <meta.updated minus 1 day>   # ~13 batched queries, cents per run
    ```
-   Pay-per-use ($0.005 per post returned); covers every official's X handle. Review `data/x_api_candidates.json` entries with `"already_recorded": false`: verify (step 4), quote verbatim, record even if the post is critical of other officials (the site records statements, not stance). Near-duplicate reposts: keep one. If the token file is missing or the API returns 401/402/403, note it in the changelog and fall back to 2b.
+   Pay-per-use ($0.005 per post returned; check usage with `GET https://api.x.com/2/usage/tweets`); covers every official's roster X handle plus personal/campaign/missing handles in `data/extra_x_handles.json` — when you verify a statement from an account not in the roster, add that handle there. Review `data/x_api_candidates.json` entries with `"already_recorded": false`: verify (step 4), quote verbatim, record even if the post is critical of other officials (the site records statements, not stance). Near-duplicate reposts: keep one. If the token file is missing or the API returns 401/402/403, note it in the changelog and fall back to 2b.
 
 2b. **Scan X timelines (no login, fallback only)** — slow (X throttles to a few requests per 15 min):
    ```bash
