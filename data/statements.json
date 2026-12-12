@@ -80,7 +80,7 @@
   "source_url": "https://www.friendsofjackyliang.com/",
   "quote": "Violence has no place in our subways, our state, or our country. I stand with the Asian American community... May Jacky rest in peace.",
   "confidence": "high",
-  "notes": "Posted from personal/campaign account @PatRyanUC (not @RepPatRyanNY), quoting ABC's report of Liang's death. Verified via api.fxtwitter.com (2026-12-05 01:35 UTC = Dec 4 ET).",
+  "notes": "Posted from @PatRyanUC (bio: 'Proudly Representing' NY-18; his personal/campaign account, not the official @RepPatRyanNY). Posted 2026-12-05 01:35 UTC = Dec 4 ET. Verified via api.fxtwitter.com.",
   "added": "2026-12-12"
  },
  {
@@ -348,6 +348,18 @@
   "added": "2026-12-12"
  },
  {
+  "official_id": "S001201",
+  "name": "Thomas R. Suozzi",
+  "date": "2026-12-07",
+  "platform": "X",
+  "url": "https://x.com/Tom_Suozzi/status/2130012131361788242",
+  "source_url": null,
+  "quote": "The senseless killing of Jacky Liang, a hardworking chef, husband, and father, is horrifying… These violent offenders who killed Jacky Liang need to pay for their crime.",
+  "confidence": "high",
+  "notes": "Personal account @Tom_Suozzi; from community submission (uscardforum); verified via api.fxtwitter.com.",
+  "added": "2026-12-12"
+ },
+ {
   "official_id": "E000297",
   "name": "Adriano Espaillat",
   "date": "2026-12-08",
@@ -609,6 +621,18 @@
   "quote": "Last night, I joined colleagues on the House floor to honor Jacky Liang, a hardworking immigrant, chef and father brutally beaten to death while commuting home from an 11-hour shift.",
   "confidence": "high",
   "notes": "Submitted by site owner (attributed to Garbarino, but the page is Congressman Nick LaLota's). Text verified from page metadata; date inferred from 'last night' = Dec 8 floor moment of silence.",
+  "added": "2026-12-12"
+ },
+ {
+  "official_id": "L000598",
+  "name": "Nick LaLota",
+  "date": "2026-12-09",
+  "platform": "X",
+  "url": "https://x.com/RepLaLota/status/2130739303286194260",
+  "source_url": null,
+  "quote": "Last night, I joined colleagues on the House floor to honor Jacky Liang, a hardworking immigrant, chef and father brutally beaten to death while commuting home from an 11-hour shift.",
+  "confidence": "high",
+  "notes": "From community submission (uscardforum); verified via api.fxtwitter.com. Same text as his Facebook post.",
   "added": "2026-12-12"
  },
  {

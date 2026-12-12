@@ -14,3 +14,8 @@
 ## 2026-12-12 — targeted NY/NJ pass
 - Added (X): Rep. Tom Suozzi (NY-3), Rep. Claudia Tenney (NY-24), Rep. Pat Ryan (NY-18, campaign account), Rep. Mike Lawler (NY-17, campaign account), Rep. Josh Gottheimer (NJ-5), Rep. Analilia Mejia (NJ-11).
 - Method change: per-official targeted searches + event-participant expansion (see skill); friendsofjackyliang.com used as a lead source.
+
+## 2026-12-12 — community cross-check (uscardforum)
+- Added: Rep. Nick LaLota X post (in addition to Facebook); Rep. Tom Suozzi personal-account X post.
+- Not added: Rep. Andrew Garbarino — the submitted link is Rep. LaLota's Facebook page; no Garbarino statement found yet.
+- Kept: Rep. Pat Ryan (listed there as "no comment") — Dec 4 post from his own @PatRyanUC account, verified.
