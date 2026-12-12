@@ -24,3 +24,6 @@
 - Added: Rep. Ken Calvert (CA-41) — X 2026-12-09.
 - Added: Rep. Mark Takano (CA-39) — Facebook/Instagram ~2026-12-07.
 - Added: Rep. Dave Min (CA-47) — X 2026-12-08 (found by X timeline scan).
+
+## 2026-12-12 — official X API backfill (full-archive search, 13 batched queries, ~$0.06)
+- Added (X): Gov. Bob Ferguson (WA), Gov. Ned Lamont (CT), Gov. Maura Healey (MA), Gov. Mikie Sherrill (NJ), Sen. Bernie Moreno (OH), Rep. Jamie Raskin (MD-8), Rep. Russell Fry (SC-7), Rep. William Timmons (SC-4).

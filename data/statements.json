@@ -132,6 +132,18 @@
   "added": "2026-12-12"
  },
  {
+  "official_id": "T000480",
+  "name": "William R. Timmons IV",
+  "date": "2026-12-05",
+  "platform": "X",
+  "url": "https://x.com/RepTimmons/status/2129361078824095909",
+  "source_url": null,
+  "quote": "Governor, you mourn Jacky Liang and “demand justice” while the policies you defend make real consequences for his killers almost impossible. A 12-year-old stomped him to death and two of the attackers go to family court. That is…",
+  "confidence": "high",
+  "notes": "Found via official X API full-archive search (from: batch query).",
+  "added": "2026-12-12"
+ },
+ {
   "official_id": "C001067",
   "name": "Yvette D. Clarke",
   "date": "2026-12-05",
@@ -372,6 +384,18 @@
   "added": "2026-12-12"
  },
  {
+  "official_id": "T000480",
+  "name": "William R. Timmons IV",
+  "date": "2026-12-07",
+  "platform": "X",
+  "url": "https://x.com/RepTimmons/status/2130048522221215792",
+  "source_url": null,
+  "quote": "Protect each other? The last time a New Yorker tried to protect someone on a subway, prosecutors tried to put him away for 15 years. Now the boy who MURDERED Jacky Liang is looking at 18 months. New…",
+  "confidence": "high",
+  "notes": "Found via official X API full-archive search (from: batch query).",
+  "added": "2026-12-12"
+ },
+ {
   "official_id": "E000297",
   "name": "Adriano Espaillat",
   "date": "2026-12-08",
@@ -417,6 +441,18 @@
   "quote": "What happened to Liang Jie Cai is absolutely horrible. Murder is murder regardless of age.",
   "confidence": "high",
   "notes": "Posted 9:37 PM ET Dec 8; verified via api.fxtwitter.com.",
+  "added": "2026-12-12"
+ },
+ {
+  "official_id": "M001242",
+  "name": "Bernie Moreno",
+  "date": "2026-12-08",
+  "platform": "X",
+  "url": "https://x.com/berniemoreno/status/2130299096254619650",
+  "source_url": null,
+  "quote": "It took AOC almost 2 whole weeks to comment on Jacky Liang, a working man beaten to death on a subway car in her own backyard. Now we know why. She was focused on something much more important:…",
+  "confidence": "high",
+  "notes": "Found via official X API full-archive search (from: batch query).",
   "added": "2026-12-12"
  },
  {
@@ -696,6 +732,18 @@
   "added": "2026-12-12"
  },
  {
+  "official_id": "F000478",
+  "name": "Russell Fry",
+  "date": "2026-12-09",
+  "platform": "X",
+  "url": "https://x.com/RepRussellFry/status/2130790341762744482",
+  "source_url": null,
+  "quote": "Jacky Liang came to the U.S. to chase the American dream. He was a father who sent money home to his son and family every month. He was beaten to death on his way home from work, and…",
+  "confidence": "high",
+  "notes": "Found via official X API full-archive search (from: batch query).",
+  "added": "2026-12-12"
+ },
+ {
   "official_id": "L000607",
   "name": "Sam T. Liccardo",
   "date": "2026-12-09",
@@ -825,6 +873,66 @@
   "quote": "As a member of CAPAC, I stand with my colleagues in denouncing the murder of Jie Cai “Jacky” Liang.",
   "confidence": "high",
   "notes": "CAPAC associate member.",
+  "added": "2026-12-12"
+ },
+ {
+  "official_id": "gov-WA",
+  "name": "Bob Ferguson",
+  "date": "2026-12-12",
+  "platform": "X",
+  "url": "https://x.com/GovBobFerguson/status/2131813337705103360",
+  "source_url": null,
+  "quote": "Today, I join Washingtonians in calling for unity and an end to violence against the Asian American, Native Hawaiian, and Pacific Islander community following the murder of Jacky Liang. As we think of Jacky's wife and son, we're…",
+  "confidence": "high",
+  "notes": "Found via official X API full-archive search (from: batch query).",
+  "added": "2026-12-12"
+ },
+ {
+  "official_id": "R000606",
+  "name": "Jamie Raskin",
+  "date": "2026-12-12",
+  "platform": "X",
+  "url": "https://x.com/RepRaskin/status/2131750755228934209",
+  "source_url": null,
+  "quote": "Jie Cai “Jacky” Liang was adored by his family and many friends. As Americans gather at the Lincoln Memorial today to honor his beautiful life and legacy, millions more echo their demand for justice and accountability for this…",
+  "confidence": "high",
+  "notes": "Found via official X API full-archive search (from: batch query).",
+  "added": "2026-12-12"
+ },
+ {
+  "official_id": "gov-MA",
+  "name": "Maura Healey",
+  "date": "2026-12-12",
+  "platform": "X",
+  "url": "https://x.com/MassGovernor/status/2131826015206850870",
+  "source_url": null,
+  "quote": "Jacky Liang should still be here. My heart is with his family and everyone who loved him. As the country comes together to remember Jacky and demand justice for his senseless murder, I want you to know that…",
+  "confidence": "high",
+  "notes": "Found via official X API full-archive search (from: batch query).",
+  "added": "2026-12-12"
+ },
+ {
+  "official_id": "gov-NJ",
+  "name": "Mikie Sherrill",
+  "date": "2026-12-12",
+  "platform": "X",
+  "url": "https://x.com/GovSherrillNJ/status/2131792159183388947",
+  "source_url": null,
+  "quote": "I’m heartbroken by the killing of Jacky Jie Cai Liang and am keeping his family and loved ones in my thoughts. As so many gather this weekend to honor his life, I join them in mourning his loss…",
+  "confidence": "high",
+  "notes": "Found via official X API full-archive search (from: batch query).",
+  "added": "2026-12-12"
+ },
+ {
+  "official_id": "gov-CT",
+  "name": "Ned Lamont",
+  "date": "2026-12-12",
+  "platform": "X",
+  "url": "https://x.com/GovNedLamont/status/2131828285571268934",
+  "source_url": null,
+  "quote": "Jacky Liang was 42 years old. He came to this country from China and worked long hours to support his family. A senseless act of violence took his life as he was making his way home from an…",
+  "confidence": "high",
+  "notes": "Found via official X API full-archive search (from: batch query).",
   "added": "2026-12-12"
  }
 ]

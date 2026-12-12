@@ -2,3 +2,5 @@ data/raw/
 __pycache__/
 .DS_Store
 data/x_candidates.json
+.config/
+data/x_api_candidates.json
