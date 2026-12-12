@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>他们为梁杰财发声了吗？ Did they speak up for Jacky Liang?</title>
+<meta name="description" content="追踪全美联邦参众议员和州长是否就梁杰财（Jacky Liang）遇害事件公开发声。Tracking which U.S. Senators, Representatives and Governors have publicly spoken out about the killing of Jacky Liang.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <span class="candle" aria-hidden="true">🕯️</span>
+      <button id="lang-toggle" class="lang" type="button">English</button>
+    </div>
+    <h1 data-i18n="title"></h1>
+    <p class="lede" data-i18n="lede"></p>
+    <div id="stats" class="stats"></div>
+    <p class="updated"><span data-i18n="updated"></span> <b id="updated"></b></p>
+    <p class="feedback" id="feedback"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" id="find">
+    <h2 data-i18n="findTitle"></h2>
+    <p class="hint" data-i18n="findHint"></p>
+    <form id="zip-form" class="zip-form" autocomplete="on">
+      <input id="zip" name="zip" inputmode="numeric" pattern="\d{5}" maxlength="5" placeholder="ZIP e.g. 11219" aria-label="ZIP code">
+      <button type="submit" data-i18n="findBtn"></button>
+    </form>
+    <div id="zip-result"></div>
+  </section>
+
+  <section class="panel">
+    <h2 data-i18n="browseTitle"></h2>
+    <div class="filters">
+      <input id="q" type="search" data-i18n-placeholder="searchPh" aria-label="search">
+      <select id="f-state" aria-label="state"></select>
+      <select id="f-office" aria-label="office"></select>
+      <select id="f-party" aria-label="party"></select>
+    </div>
+    <div class="chips" id="status-chips"></div>
+    <p class="count" id="count"></p>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section class="panel share">
+    <img src="qr.png" width="160" height="160" alt="QR code">
+    <div>
+      <h2 data-i18n="shareTitle"></h2>
+      <p class="hint" data-i18n="shareHint"></p>
+      <p><code id="site-url"></code></p>
+      <button type="button" class="btn" id="copy-link" data-i18n="copyLink"></button>
+    </div>
+  </section>
+
+  <section class="panel method">
+    <h2 data-i18n="methodTitle"></h2>
+    <div data-i18n-html="methodBody"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p data-i18n="footer"></p>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

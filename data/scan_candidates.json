@@ -1,0 +1,71 @@
+{
+ "scanned_at": "2026-12-12T17:23:33+00:00",
+ "officials_scanned": 539,
+ "unreachable": [
+  "B000490",
+  "A000055",
+  "B001257",
+  "B001260",
+  "W000795",
+  "W000806",
+  "W000808"
+ ],
+ "candidates": [
+  {
+   "id": "M000317",
+   "name": "Nicole Malliotakis",
+   "office": "Representative",
+   "state": "NY",
+   "pages_fetched": 2,
+   "hits": [
+    {
+     "level": "strong",
+     "title": "Malliotakis Mourns “Jacky” Liang, Calls for Reform of New York’s Lax Laws",
+     "link": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws",
+     "found_on": "https://malliotakis.house.gov",
+     "already_recorded": false
+    },
+    {
+     "level": "strong",
+     "title": "",
+     "link": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+     "found_on": "https://malliotakis.house.gov/media/press-releases",
+     "already_recorded": false
+    }
+   ]
+  },
+  {
+   "id": "C001080",
+   "name": "Judy Chu",
+   "office": "Representative",
+   "state": "CA",
+   "pages_fetched": 3,
+   "hits": [
+    {
+     "level": "strong",
+     "title": "Rep. Chu’s Statement on the Death of Jie Cai “Jacky” Liang",
+     "link": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
+     "found_on": "https://chu.house.gov/media-center/press-releases",
+     "already_recorded": false
+    }
+   ]
+  },
+  {
+   "id": "C001067",
+   "name": "Yvette D. Clarke",
+   "office": "Representative",
+   "state": "NY",
+   "pages_fetched": 2,
+   "hits": [
+    {
+     "level": "strong",
+     "title": "(mention in page text)",
+     "snippet": "is time leading Senate Democrats, his Rep. Yvette D. Clarke @RepYvetteClarke · 5 Dec 2129310228638486658 The tragic, senseless death of our neighbor, Jie Cai Liang, known to many as Jacky, is a devastating reminder that violence is a consequence of silence, and we must stand up against the hate and fight back against the policy failures that endang",
+     "link": "https://clarke.house.gov",
+     "found_on": "https://clarke.house.gov",
+     "already_recorded": false
+    }
+   ]
+  }
+ ]
+}

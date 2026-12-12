@@ -1,0 +1,416 @@
+[
+  {
+    "state": "AL",
+    "name": "Kay Ivey",
+    "party": "Republican",
+    "x_handle": "GovernorKayIvey",
+    "website": "https://governor.alabama.gov",
+    "contact_url": "https://governor.alabama.gov/contact/"
+  },
+  {
+    "state": "AK",
+    "name": "Jonathan Kreiss-Tomkins",
+    "party": "Democrat",
+    "x_handle": "jktforak",
+    "website": "https://gov.alaska.gov",
+    "contact_url": "https://gov.alaska.gov/contact/",
+    "notes": "Sworn in Dec 7, 2026 (succeeded Mike Dunleavy). X handle is the one linked from gov.alaska.gov (originally a campaign handle)."
+  },
+  {
+    "state": "AZ",
+    "name": "Katie Hobbs",
+    "party": "Democrat",
+    "x_handle": "GovernorHobbs",
+    "website": "https://azgovernor.gov",
+    "contact_url": "https://azgovernor.gov/constituent-engagement"
+  },
+  {
+    "state": "AR",
+    "name": "Sarah Huckabee Sanders",
+    "party": "Republican",
+    "x_handle": "SarahHuckabee",
+    "website": "https://governor.arkansas.gov",
+    "contact_url": "https://governor.arkansas.gov/interact/contact-the-governor/",
+    "notes": "No X link on official site; @SarahHuckabee is her personal account (bio: 'Governor of Arkansas')."
+  },
+  {
+    "state": "CA",
+    "name": "Gavin Newsom",
+    "party": "Democrat",
+    "x_handle": "CAgovernor",
+    "website": "https://www.gov.ca.gov",
+    "contact_url": "https://www.gov.ca.gov/contact/",
+    "notes": "Also personal account @GavinNewsom."
+  },
+  {
+    "state": "CO",
+    "name": "Jared Polis",
+    "party": "Democrat",
+    "x_handle": "GovofCO",
+    "website": "https://governorsoffice.colorado.gov",
+    "contact_url": "https://www.colorado.gov/governor/contact-us"
+  },
+  {
+    "state": "CT",
+    "name": "Ned Lamont",
+    "party": "Democrat",
+    "x_handle": "GovNedLamont",
+    "website": "https://portal.ct.gov/governor",
+    "contact_url": "https://portal.ct.gov/governor/contact-the-governor"
+  },
+  {
+    "state": "DE",
+    "name": "Matt Meyer",
+    "party": "Democrat",
+    "x_handle": "MattMeyerDE",
+    "website": "https://governor.delaware.gov",
+    "contact_url": "https://governor.delaware.gov/contact/"
+  },
+  {
+    "state": "FL",
+    "name": "Ron DeSantis",
+    "party": "Republican",
+    "x_handle": "GovRonDeSantis",
+    "website": "https://www.flgov.com",
+    "contact_url": "https://www.flgov.com/eog/leadership/people/ron-desantis/contact"
+  },
+  {
+    "state": "GA",
+    "name": "Brian Kemp",
+    "party": "Republican",
+    "x_handle": "GovKemp",
+    "website": "https://gov.georgia.gov",
+    "contact_url": "https://gov.georgia.gov/contact-us"
+  },
+  {
+    "state": "HI",
+    "name": "Josh Green",
+    "party": "Democrat",
+    "x_handle": "GovJoshGreenMD",
+    "website": "https://governor.hawaii.gov",
+    "contact_url": "https://governor.hawaii.gov/contact-us/contact-the-governor/"
+  },
+  {
+    "state": "ID",
+    "name": "Brad Little",
+    "party": "Republican",
+    "x_handle": "GovernorLittle",
+    "website": "https://gov.idaho.gov",
+    "contact_url": "https://gov.idaho.gov/contact/"
+  },
+  {
+    "state": "IL",
+    "name": "JB Pritzker",
+    "party": "Democrat",
+    "x_handle": "GovPritzker",
+    "website": "https://gov.illinois.gov",
+    "contact_url": "https://gov.illinois.gov/contact-us/contact-the-governor.html"
+  },
+  {
+    "state": "IN",
+    "name": "Mike Braun",
+    "party": "Republican",
+    "x_handle": "GovBraun",
+    "website": "https://www.in.gov/gov",
+    "contact_url": "https://www.in.gov/gov/contact-gov-braun/"
+  },
+  {
+    "state": "IA",
+    "name": "Kim Reynolds",
+    "party": "Republican",
+    "x_handle": "IAGovernor",
+    "website": "https://governor.iowa.gov",
+    "contact_url": "https://governor.iowa.gov/contact-office-governor"
+  },
+  {
+    "state": "KS",
+    "name": "Laura Kelly",
+    "party": "Democrat",
+    "x_handle": "GovLauraKelly",
+    "website": "https://www.governor.ks.gov",
+    "contact_url": "https://www.governor.ks.gov/serving-kansans/constituent-services",
+    "notes": "X handle not confirmed from official site (site blocks automated access)."
+  },
+  {
+    "state": "KY",
+    "name": "Andy Beshear",
+    "party": "Democrat",
+    "x_handle": "GovAndyBeshear",
+    "website": "https://governor.ky.gov",
+    "contact_url": "https://governor.ky.gov/Service/Pages/Constituent-Services.aspx"
+  },
+  {
+    "state": "LA",
+    "name": "Jeff Landry",
+    "party": "Republican",
+    "x_handle": "LAGovJeffLandry",
+    "website": "https://gov.louisiana.gov",
+    "contact_url": "https://gov.louisiana.gov/contact-the-governors-office"
+  },
+  {
+    "state": "ME",
+    "name": "Janet Mills",
+    "party": "Democrat",
+    "x_handle": "GovJanetMills",
+    "website": "https://www.maine.gov/governor/mills",
+    "contact_url": "https://www.maine.gov/governor/mills/contact"
+  },
+  {
+    "state": "MD",
+    "name": "Wes Moore",
+    "party": "Democrat",
+    "x_handle": "GovWesMoore",
+    "website": "https://governor.maryland.gov",
+    "contact_url": "https://governor.maryland.gov/contact-us"
+  },
+  {
+    "state": "MA",
+    "name": "Maura Healey",
+    "party": "Democrat",
+    "x_handle": "MassGovernor",
+    "website": "https://www.mass.gov/orgs/office-of-the-governor",
+    "contact_url": "https://www.mass.gov/info-details/email-the-governors-office"
+  },
+  {
+    "state": "MI",
+    "name": "Gretchen Whitmer",
+    "party": "Democrat",
+    "x_handle": "GovWhitmer",
+    "website": "https://www.michigan.gov/whitmer",
+    "contact_url": "https://www.michigan.gov/whitmer/contact"
+  },
+  {
+    "state": "MN",
+    "name": "Tim Walz",
+    "party": "Democrat",
+    "x_handle": "GovTimWalz",
+    "website": "https://mn.gov/governor",
+    "contact_url": "https://mn.gov/governor/contact/",
+    "notes": "Party: Minnesota Democratic–Farmer–Labor (DFL), affiliate of the Democratic Party."
+  },
+  {
+    "state": "MS",
+    "name": "Tate Reeves",
+    "party": "Republican",
+    "x_handle": "tatereeves",
+    "website": "https://governorreeves.ms.gov",
+    "contact_url": "https://governorreeves.ms.gov/",
+    "notes": "No dedicated contact page found; site lists governor@govreeves.ms.gov and 601-359-3150."
+  },
+  {
+    "state": "MO",
+    "name": "Mike Kehoe",
+    "party": "Republican",
+    "x_handle": "GovMikeKehoe",
+    "website": "https://governor.mo.gov",
+    "contact_url": "https://governor.mo.gov/contact-us/mo-governor"
+  },
+  {
+    "state": "MT",
+    "name": "Greg Gianforte",
+    "party": "Republican",
+    "x_handle": "GovGianforte",
+    "website": "https://governor.mt.gov",
+    "contact_url": "https://governor.mt.gov/Contact/"
+  },
+  {
+    "state": "NE",
+    "name": "Jim Pillen",
+    "party": "Republican",
+    "x_handle": "TeamPillen",
+    "website": "https://governor.nebraska.gov",
+    "contact_url": "https://governor.nebraska.gov/contact-governor",
+    "notes": "X handle is the one linked from governor.nebraska.gov."
+  },
+  {
+    "state": "NV",
+    "name": "Joe Lombardo",
+    "party": "Republican",
+    "x_handle": "JosephMLombardo",
+    "website": "https://gov.nv.gov",
+    "contact_url": "https://gov.nv.gov/constituent-services/contacting-the-governor/",
+    "notes": "X handle is the one linked from gov.nv.gov."
+  },
+  {
+    "state": "NH",
+    "name": "Kelly Ayotte",
+    "party": "Republican",
+    "x_handle": "KellyAyotte",
+    "website": "https://www.governor.nh.gov",
+    "contact_url": "https://www.governor.nh.gov/contact-governor-ayotte",
+    "notes": "Official site links no X account; @KellyAyotte is her personal/campaign account."
+  },
+  {
+    "state": "NJ",
+    "name": "Mikie Sherrill",
+    "party": "Democrat",
+    "x_handle": "GovSherrillNJ",
+    "website": "https://www.nj.gov/governor",
+    "contact_url": "https://www.nj.gov/governor/contact/",
+    "notes": "Took office Jan 20, 2026."
+  },
+  {
+    "state": "NM",
+    "name": "Michelle Lujan Grisham",
+    "party": "Democrat",
+    "x_handle": "GovMLG",
+    "website": "https://www.governor.state.nm.us",
+    "contact_url": "https://www.governor.state.nm.us/contact-the-governor/"
+  },
+  {
+    "state": "NY",
+    "name": "Kathy Hochul",
+    "party": "Democrat",
+    "x_handle": "GovKathyHochul",
+    "website": "https://www.governor.ny.gov",
+    "contact_url": "https://www.governor.ny.gov/content/governor-contact-form"
+  },
+  {
+    "state": "NC",
+    "name": "Josh Stein",
+    "party": "Democrat",
+    "x_handle": "NC_Governor",
+    "website": "https://governor.nc.gov",
+    "contact_url": "https://governor.nc.gov/contact/contact-governor-stein"
+  },
+  {
+    "state": "ND",
+    "name": "Kelly Armstrong",
+    "party": "Republican",
+    "x_handle": "GovArmstrong",
+    "website": "https://www.governor.nd.gov",
+    "contact_url": "https://www.governor.nd.gov/contact-us"
+  },
+  {
+    "state": "OH",
+    "name": "Mike DeWine",
+    "party": "Republican",
+    "x_handle": "GovMikeDeWine",
+    "website": "https://governor.ohio.gov",
+    "contact_url": "https://governor.ohio.gov/contact"
+  },
+  {
+    "state": "OK",
+    "name": "Kevin Stitt",
+    "party": "Republican",
+    "x_handle": "GovStitt",
+    "website": "https://oklahoma.gov/governor.html",
+    "contact_url": "https://oklahoma.gov/governor/contact.html"
+  },
+  {
+    "state": "OR",
+    "name": "Tina Kotek",
+    "party": "Democrat",
+    "x_handle": "GovTinaKotek",
+    "website": "https://www.oregon.gov/gov",
+    "contact_url": "https://www.oregon.gov/gov/pages/contact-us.aspx"
+  },
+  {
+    "state": "PA",
+    "name": "Josh Shapiro",
+    "party": "Democrat",
+    "x_handle": "GovernorShapiro",
+    "website": "https://www.pa.gov/governor",
+    "contact_url": "https://www.pa.gov/governor/contact-us"
+  },
+  {
+    "state": "RI",
+    "name": "Dan McKee",
+    "party": "Democrat",
+    "x_handle": "GovDanMcKee",
+    "website": "https://governor.ri.gov",
+    "contact_url": "https://governor.ri.gov/contact"
+  },
+  {
+    "state": "SC",
+    "name": "Henry McMaster",
+    "party": "Republican",
+    "x_handle": "henrymcmaster",
+    "website": "https://governor.sc.gov",
+    "contact_url": "https://contactgovernor.my.site.com/constituents/s/contact-the-governor",
+    "notes": "governor.sc.gov links the press office account @scgovernorpress; @henrymcmaster is the governor's own account."
+  },
+  {
+    "state": "SD",
+    "name": "Larry Rhoden",
+    "party": "Republican",
+    "x_handle": "GovLarryRhoden",
+    "website": "https://governor.sd.gov",
+    "contact_url": "https://governor.sd.gov/office/contact.aspx"
+  },
+  {
+    "state": "TN",
+    "name": "Bill Lee",
+    "party": "Republican",
+    "x_handle": "GovBillLee",
+    "website": "https://www.tn.gov/governor",
+    "contact_url": "https://www.tn.gov/governor/contact-us.html"
+  },
+  {
+    "state": "TX",
+    "name": "Greg Abbott",
+    "party": "Republican",
+    "x_handle": "GovAbbott",
+    "website": "https://gov.texas.gov",
+    "contact_url": "https://gov.texas.gov/contact"
+  },
+  {
+    "state": "UT",
+    "name": "Spencer Cox",
+    "party": "Republican",
+    "x_handle": "GovCox",
+    "website": "https://governor.utah.gov",
+    "contact_url": "https://governor.utah.gov/contact/"
+  },
+  {
+    "state": "VT",
+    "name": "Phil Scott",
+    "party": "Republican",
+    "x_handle": "GovPhilScott",
+    "website": "https://governor.vermont.gov",
+    "contact_url": "https://governor.vermont.gov/contact-us-requests"
+  },
+  {
+    "state": "VA",
+    "name": "Abigail Spanberger",
+    "party": "Democrat",
+    "x_handle": "GovernorVA",
+    "website": "https://www.governor.virginia.gov",
+    "contact_url": "https://www.governor.virginia.gov/constituent-services/contact-the-governors-office/",
+    "notes": "Took office Jan 2026."
+  },
+  {
+    "state": "WA",
+    "name": "Bob Ferguson",
+    "party": "Democrat",
+    "x_handle": "GovBobFerguson",
+    "website": "https://governor.wa.gov",
+    "contact_url": "https://governor.wa.gov/contacting-governor",
+    "notes": "governor.wa.gov also links the office account @WaStateGov."
+  },
+  {
+    "state": "WV",
+    "name": "Patrick Morrisey",
+    "party": "Republican",
+    "x_handle": "wvgovernor",
+    "website": "https://governor.wv.gov",
+    "contact_url": "https://wv.accessgov.com/governor/Forms/Page/submitcomment-governor/contact-governor"
+  },
+  {
+    "state": "WI",
+    "name": "Tony Evers",
+    "party": "Democrat",
+    "x_handle": "GovEvers",
+    "website": "https://evers.wi.gov",
+    "contact_url": "https://evers.wi.gov/Pages/DOC_Contact.aspx"
+  },
+  {
+    "state": "WY",
+    "name": "Mark Gordon",
+    "party": "Republican",
+    "x_handle": "GovernorGordon",
+    "website": "https://governor.wyo.gov",
+    "contact_url": "https://governor.wyo.gov/contact/governor",
+    "notes": "X handle from governor.wyo.gov site bundle."
+  }
+]

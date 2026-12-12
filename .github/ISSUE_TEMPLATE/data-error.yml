@@ -1,0 +1,40 @@
+name: "数据有误 / Data error"
+description: "某位官员的信息或声明记录有误（链接失效、引用错误、不是本人、日期错误等）/ Something on the site is wrong"
+title: "[数据有误 Data error] "
+labels: ["data-error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你帮助我们改正数据！请尽量附上证据链接。
+        Thanks for helping keep the data accurate! Please include evidence links where possible.
+  - type: input
+    id: official
+    attributes:
+      label: "官员 / Official"
+      description: "姓名、职位、州，例如 Sen. Chuck Schumer (NY) / Name, office, state"
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: "问题类型 / What's wrong"
+      options:
+        - "链接失效 / Broken link"
+        - "引用内容有误 / Quote is wrong"
+        - "不是本人或与此事无关 / Not by this official, or not about Jacky Liang"
+        - "日期有误 / Wrong date"
+        - "官员信息有误（姓名、选区、联系方式）/ Wrong official info (name, district, contact)"
+        - "其他 / Other"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "详细说明与正确信息 / Details and the correct information"
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: "证据链接 / Evidence link"

@@ -1,0 +1,34 @@
+name: "遗漏的声明 / Missing statement"
+description: "我看到某位议员或州长公开发声了，但网站上没有 / An official spoke out but the site doesn't show it"
+title: "[遗漏声明 Missing statement] "
+labels: ["missing-statement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请提供公开可访问的链接（X、Facebook、Instagram、新闻稿、新闻报道、视频等）。我们核实后会更新网站。
+        Please share a publicly accessible link (X, Facebook, Instagram, press release, news article, video…). We'll verify it and update the site.
+  - type: input
+    id: official
+    attributes:
+      label: "官员 / Official"
+      description: "姓名、职位、州，例如 Rep. Grace Meng (NY-6) / Name, office, state"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: "声明链接 / Link to the statement"
+      placeholder: "https://x.com/..."
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: "发布日期 / Date"
+      placeholder: "2026-12-12"
+  - type: textarea
+    id: details
+    attributes:
+      label: "补充说明 / Notes"
+      description: "例如：在集会上的讲话、只发了中文帖子等 / e.g. spoke at a rally, posted in Chinese only"
