@@ -29,7 +29,7 @@
       findHint: "输入你的5位邮编（ZIP），查看代表你的联邦参议员、众议员和州长是否已经发声。",
       findBtn: "查找",
       browseTitle: "全部名单",
-      searchPh: "搜索姓名 / 州 / 选区…",
+      searchPh: "搜索姓名 / 州 / 邮编…",
       methodTitle: "说明与方法",
       methodBody: `<ul>
         <li><b>覆盖范围：</b>第119届国会全部参议员、众议员（含无投票权代表）以及50位州长。</li>
@@ -66,7 +66,7 @@
       findHint: "Enter your 5-digit ZIP code to see whether your Senators, Representative and Governor have spoken out.",
       findBtn: "Find",
       browseTitle: "All officials",
-      searchPh: "Search name / state / district…",
+      searchPh: "Search name / state / ZIP…",
       methodTitle: "About & methodology",
       methodBody: `<ul>
         <li><b>Coverage:</b> every member of the 119th Congress (Senators, Representatives and non-voting Delegates) and all 50 state Governors.</li>
@@ -215,9 +215,21 @@ Sincerely,
   }
 
   function filtered() {
-    const q = $("#q").value.trim().toLowerCase();
+    let q = $("#q").value.trim().toLowerCase();
+    // A 5-digit query is treated as a ZIP code: show that ZIP's senators, representatives and governor.
+    let zipDistricts = null;
+    if (/^\d{5}$/.test(q)) {
+      if (!window.ZIP_INDEX) { loadZipIndex().then(renderGrid); return []; }
+      zipDistricts = window.ZIP_INDEX[q] || [];
+      q = "";
+    }
     const st = $("#f-state").value, off = $("#f-office").value, party = $("#f-party").value;
     return DATA.officials.filter((o) => {
+      if (zipDistricts) {
+        const states = zipDistricts.map((d) => d.split("-")[0]);
+        if (!states.includes(o.state)) return false;
+        if (o.office === "Representative" && !zipDistricts.includes(`${o.state}-${o.district}`)) return false;
+      }
       if (st && o.state !== st) return false;
       if (off && o.office !== off) return false;
       if (party && o.party !== party) return false;
