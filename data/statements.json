@@ -528,6 +528,30 @@
   "added": "2026-12-12"
  },
  {
+  "official_id": "G000602",
+  "name": "Laura Gillen",
+  "date": "2026-12-09",
+  "platform": "X",
+  "url": "https://x.com/RepLauraGillen/status/2130702803492593772",
+  "source_url": null,
+  "quote": "I stood with my New York colleagues in a moment of silence to grieve the horrific death of Jacky Liang. My prayers are with his family, loved ones and his entire community.",
+  "confidence": "high",
+  "notes": "Submitted by site owner; text verified via api.fxtwitter.com (posted 2026-12-09 16:35 UTC).",
+  "added": "2026-12-12"
+ },
+ {
+  "official_id": "L000598",
+  "name": "Nick LaLota",
+  "date": "2026-12-09",
+  "platform": "Facebook",
+  "url": "https://www.facebook.com/replalota/posts/last-night-i-joined-colleagues-on-the-house-floor-to-honor-jacky-liang-a-hardwor/1173379962315826/",
+  "source_url": null,
+  "quote": "Last night, I joined colleagues on the House floor to honor Jacky Liang, a hardworking immigrant, chef and father brutally beaten to death while commuting home from an 11-hour shift.",
+  "confidence": "high",
+  "notes": "Submitted by site owner (attributed to Garbarino, but the page is Congressman Nick LaLota's). Text verified from page metadata; date inferred from 'last night' = Dec 8 floor moment of silence.",
+  "added": "2026-12-12"
+ },
+ {
   "official_id": "M000317",
   "name": "Nicole Malliotakis",
   "date": "2026-12-09",
