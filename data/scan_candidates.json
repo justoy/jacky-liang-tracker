@@ -1,16 +1,35 @@
 {
- "scanned_at": "2026-12-12T17:23:33+00:00",
- "officials_scanned": 539,
+ "scanned_at": "2026-12-13T16:27:21+00:00",
+ "officials_scanned": 589,
  "unreachable": [
-  "B000490",
-  "A000055",
-  "B001257",
-  "B001260",
-  "W000795",
-  "W000806",
-  "W000808"
+  "gov-NY",
+  "gov-RI",
+  "gov-WA"
  ],
  "candidates": [
+  {
+   "id": "M001188",
+   "name": "Grace Meng",
+   "office": "Representative",
+   "state": "NY",
+   "pages_fetched": 3,
+   "hits": [
+    {
+     "level": "strong",
+     "title": "MENG JOINS REV. AL SHARPTON AND NATIONAL ACTION NETWORK TO MEMORIALIZE JACKY LIANG AND TO CALL FOR UNITY",
+     "link": "https://meng.house.gov/media-center/press-releases/meng-joins-rev-al-sharpton-and-national-action-network-memorialize",
+     "found_on": "https://meng.house.gov",
+     "already_recorded": false
+    },
+    {
+     "level": "strong",
+     "title": "MENG LEADS MOMENT OF SILENCE ON HOUSE FLOOR HONORING THE LIFE OF JACKY LIANG",
+     "link": "https://meng.house.gov/media-center/press-releases/meng-leads-moment-silence-house-floor-honoring-life-jacky-liang",
+     "found_on": "https://meng.house.gov/media-center/press-releases",
+     "already_recorded": false
+    }
+   ]
+  },
   {
    "id": "M000317",
    "name": "Nicole Malliotakis",
@@ -23,14 +42,14 @@
      "title": "Malliotakis Mourns “Jacky” Liang, Calls for Reform of New York’s Lax Laws",
      "link": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws",
      "found_on": "https://malliotakis.house.gov",
-     "already_recorded": false
+     "already_recorded": true
     },
     {
      "level": "strong",
      "title": "",
      "link": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
      "found_on": "https://malliotakis.house.gov/media/press-releases",
-     "already_recorded": false
+     "already_recorded": true
     }
    ]
   },
@@ -46,7 +65,7 @@
      "title": "Rep. Chu’s Statement on the Death of Jie Cai “Jacky” Liang",
      "link": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
      "found_on": "https://chu.house.gov/media-center/press-releases",
-     "already_recorded": false
+     "already_recorded": true
     }
    ]
   },

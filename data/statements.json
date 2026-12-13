@@ -946,5 +946,89 @@
   "confidence": "high",
   "notes": "Found via official X API full-archive search (from: batch query).",
   "added": "2026-12-12"
+ },
+ {
+  "official_id": "M000194",
+  "name": "Nancy Mace",
+  "date": "2026-12-11",
+  "platform": "X",
+  "url": "https://x.com/RepNancyMace/status/2131501779984797896",
+  "source_url": null,
+  "quote": "Jacky Liang's child will grow up without his father. His family deserves justice.",
+  "confidence": "high",
+  "notes": "Official X API search; full text, account owner and timestamp independently verified via api.fxtwitter.com. Discusses juvenile detention and accountability.",
+  "added": "2026-12-13"
+ },
+ {
+  "official_id": "M001235",
+  "name": "Riley M. Moore",
+  "date": "2026-12-12",
+  "platform": "X",
+  "url": "https://x.com/RepRileyMoore/status/2131875485781012906",
+  "source_url": null,
+  "quote": "The horrific murder of chef Jacky Liang is absolutely heart-wrenching. My prayers are with his family.",
+  "confidence": "high",
+  "notes": "Official X API search; full text, account owner and timestamp independently verified via api.fxtwitter.com. Calls for accountability and parental responsibility; the post's sentencing claim is the official's assertion, not a verified case outcome.",
+  "added": "2026-12-13"
+ },
+ {
+  "official_id": "M000317",
+  "name": "Nicole Malliotakis",
+  "date": "2026-12-12",
+  "platform": "X",
+  "url": "https://x.com/RepNicole/status/2131869371450744947",
+  "source_url": null,
+  "quote": "Jie Cai “Jacky” Liang should be alive today. I joined his family and the community to demand stronger laws, accountability, and to teach our youth the value human life.",
+  "confidence": "high",
+  "notes": "Official X API search; full text, account owner and timestamp independently verified via api.fxtwitter.com. Describes joining Liang's family and community.",
+  "added": "2026-12-13"
+ },
+ {
+  "official_id": "P000608",
+  "name": "Scott H. Peters",
+  "date": "2026-12-12",
+  "platform": "X",
+  "url": "https://x.com/RepScottPeters/status/2131867539403845985",
+  "source_url": null,
+  "quote": "Jacky Liang should be alive today. This brutal attack by teenagers is yet another example of what happens when hateful, xenophobic rhetoric is far too common.",
+  "confidence": "high",
+  "notes": "Official X API search; full text, account owner and timestamp independently verified via api.fxtwitter.com. Calls for education, hate-crime prosecution standards and investments in AAPI safety.",
+  "added": "2026-12-13"
+ },
+ {
+  "official_id": "C001080",
+  "name": "Judy Chu",
+  "date": "2026-12-12",
+  "platform": "Rally/vigil",
+  "url": "https://www.nbclosangeles.com/news/local/jacky-liang-los-angeles-rally/3982231/",
+  "source_url": null,
+  "quote": "Today, everybody across the country must say his name, Jacky Liang, because Asian Americans have lived far too long with fear",
+  "confidence": "medium",
+  "notes": "Spoke at the December 12 Los Angeles City Hall rally. NBC Los Angeles directly attributes these remarks to Chu. No primary-source version of the rally remarks was located.",
+  "added": "2026-12-13"
+ },
+ {
+  "official_id": "M000133",
+  "name": "Edward J. Markey",
+  "date": "2026-12-12",
+  "platform": "Other",
+  "url": "https://necaa.net/2026/12/statement-from-u-s-senator-ed-markey/",
+  "source_url": null,
+  "quote": "To everyone gathered here today: I stand with you and with everyone grieving across our country. Jacky Liang should still be alive.",
+  "confidence": "medium",
+  "notes": "Full statement for the December 12 Boston Common vigil published by event organizer New England Chinese American Alliance; not evidence of personal attendance. No official Senate-site copy located. UCA's rally directory confirms NECAA's organizer role.",
+  "added": "2026-12-13"
+ },
+ {
+  "official_id": "W000817",
+  "name": "Elizabeth Warren",
+  "date": "2026-12-12",
+  "platform": "Other",
+  "url": "https://necaa.net/2026/12/statement-from-u-s-senator-elizabeth-warren/",
+  "source_url": null,
+  "quote": "We will not let this go. We will stand together with our Asian American community to bring about justice for Jacky, and to fight for a country where this does not happen ever again.",
+  "confidence": "medium",
+  "notes": "Full statement explicitly naming Jacky Jie Cai Liang for the December 12 Boston Common vigil published by event organizer New England Chinese American Alliance; not evidence of personal attendance. No official Senate-site copy located. UCA's rally directory confirms NECAA's organizer role.",
+  "added": "2026-12-13"
  }
 ]

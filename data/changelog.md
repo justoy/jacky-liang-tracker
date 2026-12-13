@@ -28,3 +28,21 @@
 ## 2026-12-12 — official X API backfill (full-archive search, 13 batched queries, ~$0.06)
 - Added (X): Gov. Bob Ferguson (WA), Gov. Ned Lamont (CT), Gov. Maura Healey (MA), Gov. Mikie Sherrill (NJ), Sen. Bernie Moreno (OH), Rep. Jamie Raskin (MD-8), Rep. Russell Fry (SC-7), Rep. William Timmons (SC-4).
 - Added: Rep. Lance Gooden (TX-5) — X 2026-12-09 (X API with extra handles list: personal/missing accounts for 21 officials).
+
+## 2026-12-13 — daily update
+- Issues: no open visitor reports returned by the public GitHub API; no issue closures.
+- Roster refreshed; all statement IDs remain current. All 50 governor names match the National Governors Association directory; no roster changes.
+- Added: Rep. Nancy Mace (SC-1) — X 2026-12-11 https://x.com/RepNancyMace/status/2131501779984797896
+- Added: Rep. Riley M. Moore (WV-2) — X 2026-12-12 https://x.com/RepRileyMoore/status/2131875485781012906
+- Added: Rep. Nicole Malliotakis (NY-11) — X 2026-12-12 https://x.com/RepNicole/status/2131869371450744947
+- Added: Rep. Scott H. Peters (CA-50) — X 2026-12-12 https://x.com/RepScottPeters/status/2131867539403845985
+- Added: Rep. Judy Chu (CA-28) — Los Angeles rally remarks 2026-12-12, directly quoted by NBC Los Angeles (medium confidence) https://www.nbclosangeles.com/news/local/jacky-liang-los-angeles-rally/3982231/
+- Added: Sen. Edward J. Markey (MA) — Boston vigil statement 2026-12-12, published by event organizer NECAA (medium confidence; not evidence of attendance) https://necaa.net/2026/12/statement-from-u-s-senator-ed-markey/
+- Added: Sen. Elizabeth Warren (MA) — Boston vigil statement 2026-12-12, published by event organizer NECAA (medium confidence; not evidence of attendance) https://necaa.net/2026/12/statement-from-u-s-senator-elizabeth-warren/
+- X API: full-archive search since 2026-12-11, 591 roster/extra accounts in 14 batched queries; 18 posts read, estimated cost $0.09 at $0.005/post. All 13 unrecorded hits checked: four added; four cross-posts/near-duplicates skipped (Healey, Green, McClain Delaney, Tokuda); two Kim posts, two Meng posts and a shorter Mace reply omitted under the three-record limit. Existing substantive records retained.
+- Official-site scan: all 589 officials checked; four officials with hits, no additional distinct statement added. Meng's December 12 release was verified but omitted under the cap, her December 8 release duplicates the recorded floor remarks, and Clarke's homepage embeds her recorded December 5 X post. No weak hits. Governor sites for NY, RI and WA were unreachable to the scanner.
+- Per-official pass: all 65 previously unrecorded officials in NY/NJ/CA individually searched (10/10/45), plus all 72 previously unrecorded officials in Sunday's rotation (CT, IN, MA, NV, OH, TN, WI). Five newly identified event participants and three older floor-event participants checked individually. Indexed search is not an exhaustive social-timeline audit; additional platform-specific checks covered six priority officials.
+- Verification: all seven additions pass the link checker; new quotes are verbatim and at most 40 words. Full check: 82 OK, one WEAK, three FAIL. Manually fetched Takano/LaLota Facebook metadata and Hochul's December 8 official transcript confirm the three script-blocked records remain public; Hochul's December 2 pre-identification post and quoted ABC7 attack report explain the keyword-only WEAK result. No records removed.
+- Build and offline rendering checks passed, including statistics and ZIP 11219; no web server started.
+- Totals: 86 statements from 66 officials — Senators 10/100, Representatives 50/439, Governors 6/50.
+- Known gaps: no verified statement found for 10 NY, 10 NJ and 44 CA priority officials, including Andrew Garbarino, Cory Booker, Adam Schiff and Alex Padilla. Unindexed/blocked X and Facebook content, inaccessible local rally reports, and Al Green's unquoted Houston rally remarks remain research gaps. No result is not proof of silence.
