@@ -46,3 +46,9 @@
 - Build and offline rendering checks passed, including statistics and ZIP 11219; no web server started.
 - Totals: 86 statements from 66 officials — Senators 10/100, Representatives 50/439, Governors 6/50.
 - Known gaps: no verified statement found for 10 NY, 10 NJ and 44 CA priority officials, including Andrew Garbarino, Cory Booker, Adam Schiff and Alex Padilla. Unindexed/blocked X and Facebook content, inaccessible local rally reports, and Al Green's unquoted Houston rally remarks remain research gaps. No result is not proof of silence.
+
+## 2026-12-13 — first statements missed in the daily update
+- Rep. Joe Wilson (SC-2) spoke at the December 12 rally in Columbia. 南卡日报 describes his call for justice without quoting him directly. The quote field is empty. https://www.52hrtt.com/klln/n/w/info/A1796864818930
+- Rep. Ted Lieu (CA-36) posted on December 6 from his personal account. Added @tedlieu to future X searches. https://x.com/tedlieu/status/2129616194768707812
+- Checked the rally report and a public mirror of Lieu's post manually. Local DNS blocked the link checker and a new X API search. The earlier daily update covered the roster and official sites.
+- Totals: 88 statements from 68 officials — Senators 10/100, Representatives 52/439, Governors 6/50.

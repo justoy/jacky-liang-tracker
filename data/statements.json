@@ -1030,5 +1030,29 @@
   "confidence": "medium",
   "notes": "Full statement explicitly naming Jacky Jie Cai Liang for the December 12 Boston Common vigil published by event organizer New England Chinese American Alliance; not evidence of personal attendance. No official Senate-site copy located. UCA's rally directory confirms NECAA's organizer role.",
   "added": "2026-12-13"
+ },
+ {
+  "official_id": "W000795",
+  "name": "Joe Wilson",
+  "date": "2026-12-12",
+  "platform": "Rally/vigil",
+  "url": "https://www.52hrtt.com/klln/n/w/info/A1796864818930",
+  "source_url": null,
+  "quote": null,
+  "confidence": "medium",
+  "notes": "南卡日报 reports that Wilson spoke at the December 12 rally at the South Carolina State House in Columbia and called for justice for Liang. The report paraphrases his remarks.",
+  "added": "2026-12-13"
+ },
+ {
+  "official_id": "L000582",
+  "name": "Ted Lieu",
+  "date": "2026-12-06",
+  "platform": "X",
+  "url": "https://x.com/tedlieu/status/2129616194768707812",
+  "source_url": "https://www.nitter.cf/tedlieu/status/2129616194768707812",
+  "quote": "My heart goes out to the family and friends of Jacky Jie Cai Liang. Investigations must proceed and the perpetrators must be held accountable.",
+  "confidence": "high",
+  "notes": "Personal account @tedlieu. The public mirror shows Lieu's own comments above a quoted post by Hakeem Jeffries. Posted December 6 at 16:37 UTC.",
+  "added": "2026-12-13"
  }
 ]
