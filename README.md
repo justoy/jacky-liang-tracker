@@ -33,7 +33,7 @@ cd site && python3 -m http.server 8765  # open http://localhost:8765
 `site/` also works when opened directly as a file (`site/index.html`).
 
 ## Daily update
-Automated: a cron job runs `scripts/run_daily.sh` every morning (Copilot CLI + the skill: research, verify, build, commit, push). `scripts/run_daily.sh --check` verifies prerequisites.
+Automated: a cron job runs `scripts/run_daily.sh` every morning (Copilot CLI + the skill: research, verify, build, commit, push). `scripts/run_daily.sh --check` verifies prerequisites. Hourly, `scripts/run_daily.sh --issues` handles new reader reports (GitHub Issues) — it only starts Copilot when an issue is new or updated.
 Manual: ask the agent “用 jacky-liang-tracker-update skill 更新网站” — see `.github/skills/jacky-liang-tracker-update/SKILL.md`.
 
 ## Deploy
