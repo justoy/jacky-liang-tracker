@@ -1066,5 +1066,41 @@
   "confidence": "medium",
   "notes": "KSDK quoted Bell at the December 12 vigil for Jacky Liang in Richmond Heights, Missouri. The quote preserves KSDK's spelling of Jackie. KMOV independently reported his remarks in support of Liang's family and Asian American communities. Reader report #2.",
   "added": "2026-12-13"
+ },
+ {
+  "official_id": "M001241",
+  "name": "Dave Min",
+  "date": "2026-12-13",
+  "platform": "X",
+  "url": "https://x.com/CongressMin/status/2132191177395024234",
+  "source_url": null,
+  "quote": "Yesterday, I joined thousands of local residents outside of Irvine City Hall to demand justice for Jacky Liang.",
+  "confidence": "high",
+  "notes": "Reflections on the December 12 Irvine rally and a call for safety and equal rights. Account, timestamp and full text verified with the official X API and public post mirror.",
+  "added": "2026-12-14"
+ },
+ {
+  "official_id": "G000553",
+  "name": "Al Green",
+  "date": "2026-12-13",
+  "platform": "X",
+  "url": "https://x.com/RepAlGreen/status/2132145983341666370",
+  "source_url": null,
+  "quote": "Before we could mourn the hateful killing of Jacky Liang, the hateful killing of David Alston occurred. Have we normalized & desensitized hate?",
+  "confidence": "high",
+  "notes": "Distinct follow-up statement, not the previously recorded Houston rally invitation. Account, timestamp and full text verified with the official X API and public post mirror.",
+  "added": "2026-12-14"
+ },
+ {
+  "official_id": "L000582",
+  "name": "Ted Lieu",
+  "date": "2026-12-13",
+  "platform": "X",
+  "url": "https://x.com/tedlieu/status/2132147965234217054",
+  "source_url": null,
+  "quote": "Thank you to all who turned out across America in honor of Jacky Liang. Thank you to United Chinese Americans and other groups for their efforts in support of National Jacky Liang Day.",
+  "confidence": "high",
+  "notes": "Personal account; quote-posts CBS News coverage of December 12 rallies and calls for government crime-prevention efforts. Account, timestamp and full text verified with the official X API and public post mirror.",
+  "added": "2026-12-14"
  }
 ]
