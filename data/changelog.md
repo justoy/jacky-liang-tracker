@@ -52,3 +52,9 @@
 - Rep. Ted Lieu (CA-36) posted on December 6 from his personal account. Added @tedlieu to future X searches. https://x.com/tedlieu/status/2129616194768707812
 - Checked the rally report and a public mirror of Lieu's post manually. Local DNS blocked the link checker and a new X API search. The earlier daily update covered the roster and official sites.
 - Totals: 88 statements from 68 officials — Senators 10/100, Representatives 52/439, Governors 6/50.
+
+## 2026-12-13 — reader report (#2)
+- Added Rep. Wesley Bell (MO-1) for his December 12 remarks at the Richmond Heights vigil. KSDK quoted him directly and KMOV confirmed he spoke in support of Liang's family. Verified both articles manually because local DNS blocked the link checker.
+- KSDK https://www.ksdk.com/article/news/community/richmond-heights-community-gathers-for-vigil-of-chinese-immigrant-killed-in-new-york-city-subway-attack/63-16e3a324-7b31-43cf-983d-e802e7f94696
+- KMOV https://www.firstalert4.com/2026/12/13/hundreds-gather-st-louis-memorial-new-york-chef-jacky-liang/
+- Totals: 89 statements from 69 officials — Senators 10/100, Representatives 53/439, Governors 6/50.
