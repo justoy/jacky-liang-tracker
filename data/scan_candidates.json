@@ -1,7 +1,8 @@
 {
- "scanned_at": "2026-12-14T16:29:08+00:00",
+ "scanned_at": "2026-12-15T16:28:26+00:00",
  "officials_scanned": 589,
  "unreachable": [
+  "H001104",
   "gov-NY",
   "gov-RI",
   "gov-WA"
@@ -66,23 +67,6 @@
      "link": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
      "found_on": "https://chu.house.gov/media-center/press-releases",
      "already_recorded": true
-    }
-   ]
-  },
-  {
-   "id": "C001067",
-   "name": "Yvette D. Clarke",
-   "office": "Representative",
-   "state": "NY",
-   "pages_fetched": 2,
-   "hits": [
-    {
-     "level": "strong",
-     "title": "(mention in page text)",
-     "snippet": "is time leading Senate Democrats, his Rep. Yvette D. Clarke @RepYvetteClarke · 5 Dec 2129310228638486658 The tragic, senseless death of our neighbor, Jie Cai Liang, known to many as Jacky, is a devastating reminder that violence is a consequence of silence, and we must stand up against the hate and fight back against the policy failures that endang",
-     "link": "https://clarke.house.gov",
-     "found_on": "https://clarke.house.gov",
-     "already_recorded": false
     }
    ]
   }

@@ -1102,5 +1102,53 @@
   "confidence": "high",
   "notes": "Personal account; quote-posts CBS News coverage of December 12 rallies and calls for government crime-prevention efforts. Account, timestamp and full text verified with the official X API and public post mirror.",
   "added": "2026-12-14"
+ },
+ {
+  "official_id": "L000599",
+  "name": "Michael Lawler",
+  "date": "2026-12-14",
+  "platform": "X",
+  "url": "https://x.com/RepMikeLawler/status/2132515337060991145",
+  "source_url": null,
+  "quote": "Jacky Liang should be here with us today.",
+  "confidence": "high",
+  "notes": "Official-account statement criticizing New York bail and juvenile-justice policies. Distinct from the December 7 campaign-account statement. Account, timestamp and complete text verified with the official X API and public post mirror; the mirror supplies the full long-post text.",
+  "added": "2026-12-15"
+ },
+ {
+  "official_id": "T000478",
+  "name": "Claudia Tenney",
+  "date": "2026-12-15",
+  "platform": "X",
+  "url": "https://x.com/RepTenney/status/2132842926392725641",
+  "source_url": null,
+  "quote": "Weeks after the brutal, deadly beating of Jacky Liang, Hochul is signing a bill that emboldens criminals over victims.",
+  "confidence": "high",
+  "notes": "Quote-post criticizing a New York sentencing law. Distinct from the December 4 statement. Account, timestamp and full text verified with the official X API and public post mirror.",
+  "added": "2026-12-15"
+ },
+ {
+  "official_id": "P000197",
+  "name": "Nancy Pelosi",
+  "date": "2026-12-13",
+  "platform": "News interview",
+  "url": "https://www.sfpublicpress.org/why-san-franciscans-took-to-the-streets-for-jacky-liang/",
+  "source_url": null,
+  "quote": "How was a child raised to be 12 years old to stomp on a person’s neck on the ground?",
+  "confidence": "medium",
+  "notes": "San Francisco Public Press directly quotes Pelosi in a roundtable exit interview the day after the December 12 march; article published December 14. Pelosi said her daughter Christine attended the march, not that she attended herself. Article text and publication metadata fetched and checked.",
+  "added": "2026-12-15"
+ },
+ {
+  "official_id": "J000294",
+  "name": "Hakeem S. Jeffries",
+  "date": "2026-12-14",
+  "platform": "Other",
+  "url": "https://nypost.com/2026/12/14/us-news/hakeem-jeffries-on-heinous-jacky-liang-nyc-subway-slaying-prosecute-alleged-teen-killers-to-full-extent-of-the-law/",
+  "source_url": null,
+  "quote": "investigate this heinous incident and prosecute those who he believes responsible to the full extent of the law.",
+  "confidence": "medium",
+  "notes": "December 14 DCCC news conference in Washington, DC. The New York Post report, published that evening, directly quotes Jeffries about Liang, prosecution and anti-Asian hate. Contiguous excerpt from his quoted expectation of District Attorney Gonzalez. Distinct from his December 4 X statement. No readable primary transcript was located.",
+  "added": "2026-12-15"
  }
 ]
