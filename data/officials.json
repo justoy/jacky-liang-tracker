@@ -8384,22 +8384,6 @@
   "photo": "https://unitedstates.github.io/images/congress/225x275/J000312.jpg"
  },
  {
-  "id": "H001104",
-  "name": "Jon Husted",
-  "last": "Husted",
-  "office": "Senator",
-  "state": "OH",
-  "district": null,
-  "party": "Republican",
-  "x": null,
-  "facebook": null,
-  "instagram": null,
-  "website": "https://www.husted.senate.gov",
-  "contact": "https://www.husted.senate.gov/contact/",
-  "phone": "202-224-3353",
-  "photo": "https://unitedstates.github.io/images/congress/225x275/H001104.jpg"
- },
- {
   "id": "M001244",
   "name": "Ashley Moody",
   "last": "Moody",
@@ -8622,6 +8606,22 @@
   "contact": null,
   "phone": "202-225-2211",
   "photo": "https://unitedstates.github.io/images/congress/225x275/T000493.jpg"
+ },
+ {
+  "id": "B000944",
+  "name": "Sherrod Brown",
+  "last": "Brown",
+  "office": "Senator",
+  "state": "OH",
+  "district": null,
+  "party": "Democrat",
+  "x": null,
+  "facebook": null,
+  "instagram": null,
+  "website": null,
+  "contact": null,
+  "phone": null,
+  "photo": "https://unitedstates.github.io/images/congress/225x275/B000944.jpg"
  },
  {
   "id": "gov-AL",

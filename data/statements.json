@@ -1150,5 +1150,41 @@
   "confidence": "medium",
   "notes": "December 14 DCCC news conference in Washington, DC. The New York Post report, published that evening, directly quotes Jeffries about Liang, prosecution and anti-Asian hate. Contiguous excerpt from his quoted expectation of District Attorney Gonzalez. Distinct from his December 4 X statement. No readable primary transcript was located.",
   "added": "2026-12-15"
+ },
+ {
+  "official_id": "L000606",
+  "name": "George Latimer",
+  "date": "2026-12-15",
+  "platform": "X",
+  "url": "https://x.com/RepGLatimer/status/2132903658241360156",
+  "source_url": null,
+  "quote": "Cruel acts like this one have no place in our country, and preventing them takes a shared responsibility.",
+  "confidence": "high",
+  "notes": "Official-account statement following the December 12 Scarsdale gathering. Full post, author and timestamp verified with the X API and public post mirror; the post alone does not establish his attendance.",
+  "added": "2026-12-16"
+ },
+ {
+  "official_id": "gov-ME",
+  "name": "Janet Mills",
+  "date": "2026-12-12",
+  "platform": "Rally/vigil",
+  "url": "https://www.wmtw.com/article/maine-community-gathers-to-honor-chef-who-died-in-nyc-subway-attack/74685966",
+  "source_url": null,
+  "quote": "In this era, in this time and day in age, this kind of thing is still happening?",
+  "confidence": "medium",
+  "notes": "Missed first-statement backfill. WMTW's report, updated December 13 at 12:28 AM EST, identifies Mills as a speaker at the Maine Asian American Community Center virtual rally on Saturday, December 12, for Jie Cai \"Jacky\" Liang and directly quotes her remarks. Article text, speaker and event date verified.",
+  "added": "2026-12-16"
+ },
+ {
+  "official_id": "D000624",
+  "name": "Debbie Dingell",
+  "date": "2026-12-12",
+  "platform": "Rally/vigil",
+  "url": "https://www.youtube.com/watch?v=L1uRVJCX9Z4",
+  "source_url": "https://www.youtube.com/watch?v=WziAyEHP9KM",
+  "quote": "",
+  "confidence": "medium",
+  "notes": "Missed first-statement backfill. Dragon Eagle TV's recording, uploaded December 13, identifies Dingell speaking at the December 12 Jacky Liang rally at Detroit's Spirit Plaza. A separate CMYYC recording uploaded December 12 explicitly describes her addressing the remembrance crowd. Both public video descriptions and upload metadata were read; no audio or frames independently reviewed. Captions returned no text, so no verbatim quotation is claimed.",
+  "added": "2026-12-16"
  }
 ]
