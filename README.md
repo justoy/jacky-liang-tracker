@@ -45,6 +45,6 @@ Visitors report problems through GitHub Issues using two forms in `.github/ISSUE
 
 ### Manual review
 
-When a source is inaccessible and other sources cannot verify the claim, the agent assigns the issue to [the maintainer](https://github.com/justoy/jacky-liang-tracker/issues?q=is%3Aissue+is%3Aopen+assignee%3Ajustoy). The site keeps its current data while review is pending.
+If the agent cannot verify a report because a source is inaccessible, it leaves the original issue open and comments once that the maintainer will review it. It keeps the site data unchanged. Leads without an issue go in the [daily changelog](data/changelog.md). The agent does not create or assign issues for manual review.
 
 To confirm a report, comment as `justoy` with `已核实` or `Verified` alone on the first line. Below it, identify the source, official, date and what you verified about Jacky Liang. Include exact words only if you checked them. The next issue run processes the comment. To dismiss a report, close the issue without a verification comment.
