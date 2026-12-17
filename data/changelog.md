@@ -106,3 +106,8 @@
 - Build and offline rendering checks passed, including statistics, all 589 cards, all statement links, ZIP 11219 and language switching; no web server started.
 - Totals: 99 statements from 73 officials — Senators 10/100, Representatives 56/439, Governors 7/50.
 - Known gaps: no verified statement found for nine NY, 10 NJ and 42 CA priority officials, including Andrew Garbarino, Cory Booker, Adam Schiff and Alex Padilla. Unindexed/blocked social posts, search engines relaxing name/site constraints, shared search throttling, inaccessible reports and unavailable Detroit captions limit coverage. The announced December 16 Queens vigil needs a later delivered-remarks check; advance notices were not counted. No result is not proof of silence.
+
+## 2026-12-17 — Buffalo vigil (#3)
+- Added Rep. Timothy M. Kennedy (NY-26) as a speaker at the December 12 vigil for Jacky Liang. The photographer identified Kennedy in [issue #3](https://github.com/justoy/jacky-liang-tracker/issues/3). [Photos](https://1drv.ms/a/c/1fe78964a24952db/IgBy-A-PlhqBSqtSczl7kFlHAaN4DRZuI5xQZ5tpwaEg1Xs) _DSC2995, _DSC2999 and _DSC3005 show the reported speaker with a microphone before the crowd. Confidence is medium. The quote is empty because we could not verify his words.
+- OneDrive shows December 13 as the capture date. We used December 12 because the photographer and [WGRZ-TV's event description](https://www.youtube.com/watch?v=-ZddxyZTlZQ) agree on the date. WGRZ confirms the event only.
+- Totals: 100 statements from 74 officials — Senators 10/100, Representatives 57/439, Governors 7/50.

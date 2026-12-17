@@ -1186,5 +1186,17 @@
   "confidence": "medium",
   "notes": "Missed first-statement backfill. Dragon Eagle TV's recording, uploaded December 13, identifies Dingell speaking at the December 12 Jacky Liang rally at Detroit's Spirit Plaza. A separate CMYYC recording uploaded December 12 explicitly describes her addressing the remembrance crowd. Both public video descriptions and upload metadata were read; no audio or frames independently reviewed. Captions returned no text, so no verbatim quotation is claimed.",
   "added": "2026-12-16"
+ },
+ {
+  "official_id": "K000402",
+  "name": "Timothy M. Kennedy",
+  "date": "2026-12-12",
+  "platform": "Rally/vigil",
+  "url": "https://1drv.ms/a/c/1fe78964a24952db/IgBy-A-PlhqBSqtSczl7kFlHAaN4DRZuI5xQZ5tpwaEg1Xs",
+  "source_url": "https://www.youtube.com/watch?v=-ZddxyZTlZQ",
+  "quote": "",
+  "confidence": "medium",
+  "notes": "In issue #3, the photographer identified Kennedy as a speaker at the Buffalo vigil for Jacky Liang. Photos _DSC2995, _DSC2999 and _DSC3005 show the reported speaker holding a microphone and facing the crowd. OneDrive lists December 13 as the capture date. The photographer and WGRZ-TV's video description place the event on December 12. WGRZ corroborates the event only. The wording of the remarks remains unverified.",
+  "added": "2026-12-17"
  }
 ]
