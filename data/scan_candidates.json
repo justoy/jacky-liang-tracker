@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-16T16:29:08+00:00",
+ "scanned_at": "2026-12-17T16:28:30+00:00",
  "officials_scanned": 589,
  "unreachable": [
   "gov-NY",
@@ -39,9 +39,9 @@
    "hits": [
     {
      "level": "strong",
-     "title": "Malliotakis Mourns “Jacky” Liang, Calls for Reform of New York’s Lax Laws",
+     "title": "",
      "link": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws",
-     "found_on": "https://malliotakis.house.gov",
+     "found_on": "https://malliotakis.house.gov/media/press-releases",
      "already_recorded": true
     },
     {
@@ -66,6 +66,22 @@
      "link": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
      "found_on": "https://chu.house.gov/media-center/press-releases",
      "already_recorded": true
+    }
+   ]
+  },
+  {
+   "id": "K000391",
+   "name": "Raja Krishnamoorthi",
+   "office": "Representative",
+   "state": "IL",
+   "pages_fetched": 2,
+   "hits": [
+    {
+     "level": "weak",
+     "title": "Krishnamoorthi Calls for Accountability on Chip Smuggling, Condemns Anti-Asian Hate, and Reaffirms Support for Taiwan at His Final China Select Committee Hearing",
+     "link": "https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-calls-accountability-chip-smuggling-condemns-anti-asian-hate",
+     "found_on": "https://krishnamoorthi.house.gov",
+     "already_recorded": false
     }
    ]
   }

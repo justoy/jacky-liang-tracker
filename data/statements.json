@@ -1198,5 +1198,41 @@
   "confidence": "medium",
   "notes": "In issue #3, the photographer identified Kennedy as a speaker at the Buffalo vigil for Jacky Liang. Photos _DSC2995, _DSC2999 and _DSC3005 show the reported speaker holding a microphone and facing the crowd. OneDrive lists December 13 as the capture date. The photographer and WGRZ-TV's video description place the event on December 12. WGRZ corroborates the event only. The wording of the remarks remains unverified.",
   "added": "2026-12-17"
+ },
+ {
+  "official_id": "G000583",
+  "name": "Josh Gottheimer",
+  "date": "2026-12-16",
+  "platform": "X",
+  "url": "https://x.com/RepJoshG/status/2133245780781621423",
+  "source_url": null,
+  "quote": "We stand with his family and with our Chinese and Asian American neighbors. There is no place for hate in our communities.",
+  "confidence": "high",
+  "notes": "Official-account statement following the Tenafly vigil for Jacky Liang. The post reports attendance by Team Gottheimer, not necessarily Gottheimer himself. Author, timestamp and complete text verified with the X API and public post mirror.",
+  "added": "2026-12-17"
+ },
+ {
+  "official_id": "L000606",
+  "name": "George Latimer",
+  "date": "2026-12-12",
+  "platform": "Rally/vigil",
+  "url": "https://www.singtaousa.com/2026/12/14/news/usa/westchester-judicial-reform/",
+  "source_url": null,
+  "quote": "",
+  "confidence": "medium",
+  "notes": "Earlier-remarks backfill. Sing Tao's December 14 report explicitly names Latimer among officials who attended and delivered remarks at the December 12 Scarsdale memorial for Jacky Liang. No individual wording is supplied, so the quote is empty. This is separate evidence of delivered remarks predating his recorded December 15 X statement.",
+  "added": "2026-12-17"
+ },
+ {
+  "official_id": "K000391",
+  "name": "Raja Krishnamoorthi",
+  "date": "2026-12-17",
+  "platform": "Press release",
+  "url": "https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-calls-accountability-chip-smuggling-condemns-anti-asian-hate",
+  "source_url": null,
+  "quote": "We must ensure rhetoric against the CCP never fuels anti-Asian scapegoating or violence. We reject hate in all its forms.",
+  "confidence": "high",
+  "notes": "Official release explicitly connects his quoted remarks to the killing of Jacky Liang. Date is the release's displayed December 17 publication date; the Select Committee's hearing directory dates the underlying hearing December 16. Found in a weak anti-Asian-hate official-site scan hit.",
+  "added": "2026-12-17"
  }
 ]
