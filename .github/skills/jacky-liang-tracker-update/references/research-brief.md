@@ -38,4 +38,5 @@ Write a JSON array to the OUTPUT path. Each object:
   "notes": "optional short context, e.g. 'spoke at Dec 12 rally in Sacramento'; else null"
 }
 At most 3 statements per official (keep the most substantial). Also write `<OUTPUT>.log.md` with queries run and unverified leads.
+For each specific source you could not inspect, include the official, public URL, claimed date if known, access problem and what a reviewer should check. Keep these leads out of verified results. The main agent handles manual review.
 Reply with a short summary: number of officials found and notable gaps. Do not modify files other than your OUTPUT files.
