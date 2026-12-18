@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-17T16:28:30+00:00",
+ "scanned_at": "2026-12-18T16:29:26+00:00",
  "officials_scanned": 589,
  "unreachable": [
   "gov-NY",
@@ -81,7 +81,7 @@
      "title": "Krishnamoorthi Calls for Accountability on Chip Smuggling, Condemns Anti-Asian Hate, and Reaffirms Support for Taiwan at His Final China Select Committee Hearing",
      "link": "https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-calls-accountability-chip-smuggling-condemns-anti-asian-hate",
      "found_on": "https://krishnamoorthi.house.gov",
-     "already_recorded": false
+     "already_recorded": true
     }
    ]
   }
