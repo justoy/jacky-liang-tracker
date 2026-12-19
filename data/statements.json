@@ -1234,5 +1234,41 @@
   "confidence": "high",
   "notes": "Official release explicitly connects his quoted remarks to the killing of Jacky Liang. Date is the release's displayed December 17 publication date; the Select Committee's hearing directory dates the underlying hearing December 16. Found in a weak anti-Asian-hate official-site scan hit.",
   "added": "2026-12-17"
+ },
+ {
+  "official_id": "M001163",
+  "name": "Doris O. Matsui",
+  "date": "2026-12-18",
+  "platform": "X",
+  "url": "https://x.com/DorisMatsui/status/2134001483263934926",
+  "source_url": null,
+  "quote": "What happened to him is deeply tragic and must reaffirm our shared commitment to the safety and well-being of one another.",
+  "confidence": "high",
+  "notes": "Funeral-day statement about Jacky Liang, distinct from her recorded House moment-of-silence post. Official account, timestamp and complete long-post wording independently verified through the X API and public post mirror.",
+  "added": "2026-12-19"
+ },
+ {
+  "official_id": "C001112",
+  "name": "Salud O. Carbajal",
+  "date": "2026-12-18",
+  "platform": "X",
+  "url": "https://x.com/RepCarbajal/status/2134057478048370859",
+  "source_url": null,
+  "quote": "His tragic loss is a solemn reminder that we must continue to stand united to confront hate, bigotry, and violence in all its forms.",
+  "confidence": "high",
+  "notes": "Funeral-day statement reflecting on the House moment of silence for Jacky Liang; does not claim funeral attendance. Official account, timestamp and complete long-post wording independently verified through the X API and public post mirror.",
+  "added": "2026-12-19"
+ },
+ {
+  "official_id": "H001066",
+  "name": "Steven Horsford",
+  "date": "2026-12-18",
+  "platform": "X",
+  "url": "https://x.com/RepHorsford/status/2134114851618500897",
+  "source_url": null,
+  "quote": "I will reintroduce my Break the Cycle of Violence Act next Congress because funding opportunities, investing in communities, and treating generational trauma is the only way to end these senseless acts of violence.",
+  "confidence": "high",
+  "notes": "Statement following a Las Vegas interfaith gathering at Masjid As-Sabur honoring David Alston and Jacky Liang. Posted December 19 at 02:33 UTC, December 18 in both New York and Nevada. Official account, timestamp and complete long-post wording verified through the X API and public post mirror. Shorter near-duplicate https://x.com/RepHorsford/status/2134113919153414537 not separately recorded; Susie Lee's named participation alone is not evidence of her own statement.",
+  "added": "2026-12-19"
  }
 ]
