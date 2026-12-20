@@ -1270,5 +1270,41 @@
   "confidence": "high",
   "notes": "Statement following a Las Vegas interfaith gathering at Masjid As-Sabur honoring David Alston and Jacky Liang. Posted December 19 at 02:33 UTC, December 18 in both New York and Nevada. Official account, timestamp and complete long-post wording verified through the X API and public post mirror. Shorter near-duplicate https://x.com/RepHorsford/status/2134113919153414537 not separately recorded; Susie Lee's named participation alone is not evidence of her own statement.",
   "added": "2026-12-19"
+ },
+ {
+  "official_id": "O000174",
+  "name": "Jon Ossoff",
+  "date": "2026-12-12",
+  "platform": "Letter",
+  "url": "https://gasiantimes.com/metro-asian-news/2026/12/13/atlanta-mourns-jacky-liang-calls-for-justice-and-public-safety/",
+  "source_url": null,
+  "quote": "",
+  "confidence": "medium",
+  "notes": "Georgia Asian Times explicitly reports that Ossoff and Warnock each sent condolence letters read aloud at the December 12 Atlanta memorial at Liberty Plaza. Article directly fetched and read. Date is the public reading, not an independently established signing date. Primary letter text unavailable; no quotation or personal attendance claimed.",
+  "added": "2026-12-20"
+ },
+ {
+  "official_id": "W000790",
+  "name": "Raphael G. Warnock",
+  "date": "2026-12-12",
+  "platform": "Letter",
+  "url": "https://gasiantimes.com/metro-asian-news/2026/12/13/atlanta-mourns-jacky-liang-calls-for-justice-and-public-safety/",
+  "source_url": null,
+  "quote": "",
+  "confidence": "medium",
+  "notes": "Georgia Asian Times explicitly reports that Ossoff and Warnock each sent condolence letters read aloud at the December 12 Atlanta memorial at Liberty Plaza. Article directly fetched and read. Date is the public reading, not an independently established signing date. Primary letter text unavailable; no quotation or personal attendance claimed.",
+  "added": "2026-12-20"
+ },
+ {
+  "official_id": "C001101",
+  "name": "Katherine M. Clark",
+  "date": "2026-12-12",
+  "platform": "Rally/vigil",
+  "url": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+  "source_url": "https://www.cbsnews.com/boston/news/jacky-liang-rally-boston-common-nyc-chef-subway/",
+  "quote": "This cannot end with some prayers, and cannot end with just kind words. This must end with justice.",
+  "confidence": "medium",
+  "notes": "Distinct delivered Boston Common vigil remarks, not her recorded December 7 Bluesky statement. Organizer NECAA's December 12 release explicitly quotes Clark; CBS Boston independently confirms attendance, not these words. Organizer report establishes actual remarks beyond the attendance-only evidence considered in earlier updates.",
+  "added": "2026-12-20"
  }
 ]
