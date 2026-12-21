@@ -202,3 +202,4 @@
 - Build and offline Chromium rendering checks passed, including statistics, all 589 grid cards, all 109 statement source links, the December 21 update date and ZIP 11219 showing two senators, three matching representatives and the governor. No web server started.
 - Totals: 109 statements from 79 officials — Senators 12/100, Representatives 60/439, Governors 7/50.
 - Known gaps: no verified statement found for eight NY, 10 NJ and 41 CA priority officials, including Andrew Garbarino, Cory Booker, Adam Schiff and Alex Padilla. Unindexed/blocked social posts, relaxed search constraints, unreadable video and incomplete event participant lists limit coverage. No result is not proof of silence.
+- Publication: update pushed in commit e0f0e22; Pages deployment https://github.com/justoy/jacky-liang-tracker/actions/runs/50847068947 succeeded. The live site now serves December 21 data with all 109 statements, resolving the previous deployment blocker.
