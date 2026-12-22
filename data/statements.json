@@ -1306,5 +1306,29 @@
   "confidence": "medium",
   "notes": "Distinct delivered Boston Common vigil remarks, not her recorded December 7 Bluesky statement. Organizer NECAA's December 12 release explicitly quotes Clark; CBS Boston independently confirms attendance, not these words. Organizer report establishes actual remarks beyond the attendance-only evidence considered in earlier updates.",
   "added": "2026-12-20"
+ },
+ {
+  "official_id": "L000590",
+  "name": "Susie Lee",
+  "date": "2026-12-21",
+  "platform": "X",
+  "url": "https://x.com/RepSusieLee/status/2135097614408528359",
+  "source_url": null,
+  "quote": "I joined our community to call for unity and solidarity amid the senseless murders of Jacky Liang and David Alston.",
+  "confidence": "high",
+  "notes": "Official-account statement about an interfaith community gathering at Masjid As-Sabur, thanking Imams Fateen Seifullah and Mujahid Ramadan. Author, timestamp and complete long-post wording independently verified through the X API and public post mirror. The date is the post date, not an independently established event date. Shorter near-duplicate https://x.com/RepSusieLee/status/2135095894118899979 omitted.",
+  "added": "2026-12-22"
+ },
+ {
+  "official_id": "M001244",
+  "name": "Ashley Moody",
+  "date": "2026-12-16",
+  "platform": "Press release",
+  "url": "https://www.moody.senate.gov/press-releases/video-senator-moody-introduces-legislation-to-keep-violent-criminals-off-city-streets/",
+  "source_url": null,
+  "quote": "from dangerous teen takeovers and firearm-related assaults that put innocent lives at risk to the recent death of Jacky Liang.",
+  "confidence": "high",
+  "notes": "Older missed first statement. Official Senate release dated December 16 explicitly names Jacky Liang in Moody's attributed statement introducing the D.C. Violent Crime Accountability Act. Primary text fetched and read December 22. Linked X post not separately inspected or added. Brandon Gill's accompanying quotation was not assumed to be a separate Liang-specific statement.",
+  "added": "2026-12-22"
  }
 ]
