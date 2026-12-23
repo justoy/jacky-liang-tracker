@@ -1330,5 +1330,17 @@
   "confidence": "high",
   "notes": "Older missed first statement. Official Senate release dated December 16 explicitly names Jacky Liang in Moody's attributed statement introducing the D.C. Violent Crime Accountability Act. Primary text fetched and read December 22. Linked X post not separately inspected or added. Brandon Gill's accompanying quotation was not assumed to be a separate Liang-specific statement.",
   "added": "2026-12-22"
+ },
+ {
+  "official_id": "C001075",
+  "name": "Bill Cassidy",
+  "date": "2026-12-18",
+  "platform": "Floor speech",
+  "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6720.htm",
+  "source_url": null,
+  "quote": "In New York, 42-year-old Jacky Liang, a Chinese man living and working in the United States legally, was brutally beaten to death on the subway by two teenagers and a 12-year-old--a child.",
+  "confidence": "high",
+  "notes": "Older missed first statement. Congressional Record, Senate, December 18, 2026, page S6720, Accountability, explicitly attributes the remarks to Mr. CASSIDY. Primary full transcript inspected; he names Jacky Liang in remarks on violence, accountability and respect regardless of race.",
+  "added": "2026-12-23"
  }
 ]

@@ -4000,22 +4000,6 @@
   "photo": "https://unitedstates.github.io/images/congress/225x275/N000190.jpg"
  },
  {
-  "id": "G000585",
-  "name": "Jimmy Gomez",
-  "last": "Gomez",
-  "office": "Representative",
-  "state": "CA",
-  "district": 34,
-  "party": "Democrat",
-  "x": "RepJimmyGomez",
-  "facebook": "RepJimmyGomez",
-  "instagram": "repjimmygomez",
-  "website": "https://gomez.house.gov",
-  "contact": "https://gomez.house.gov/contact",
-  "phone": "202-225-6235",
-  "photo": "https://unitedstates.github.io/images/congress/225x275/G000585.jpg"
- },
- {
   "id": "C001114",
   "name": "John R. Curtis",
   "last": "Curtis",
@@ -5214,22 +5198,6 @@
   "contact": "https://sarajacobs.house.gov/contact",
   "phone": "202-225-2040",
   "photo": "https://unitedstates.github.io/images/congress/225x275/J000305.jpg"
- },
- {
-  "id": "B000825",
-  "name": "Lauren Boebert",
-  "last": "Boebert",
-  "office": "Representative",
-  "state": "CO",
-  "district": 4,
-  "party": "Republican",
-  "x": "RepBoebert",
-  "facebook": "RepBoebert",
-  "instagram": null,
-  "website": "https://boebert.house.gov",
-  "contact": "https://boebert.house.gov/contact",
-  "phone": "202-225-4761",
-  "photo": "https://unitedstates.github.io/images/congress/225x275/B000825.jpg"
  },
  {
   "id": "C001039",
