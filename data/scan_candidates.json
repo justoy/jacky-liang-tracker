@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-23T16:37:27+00:00",
+ "scanned_at": "2026-12-24T16:25:46+00:00",
  "officials_scanned": 587,
  "unreachable": [
   "gov-NY",
@@ -15,6 +15,13 @@
    "state": "NY",
    "pages_fetched": 3,
    "hits": [
+    {
+     "level": "strong",
+     "title": "MENG, JOINED BY MAYOR MAMDANI AND LOCAL COMMUNITY ORGANIZATIONS, ANNOUNCE FEDERAL \"GET HOME SAFE\" AGENDA IN WAKE OF JACKY LIANG MURDER",
+     "link": "https://meng.house.gov/media-center/press-releases/meng-joined-mayor-mamdani-and-local-community-organizations-announce",
+     "found_on": "https://meng.house.gov",
+     "already_recorded": false
+    },
     {
      "level": "strong",
      "title": "MENG JOINS REV. AL SHARPTON AND NATIONAL ACTION NETWORK TO MEMORIALIZE JACKY LIANG AND TO CALL FOR UNITY",
