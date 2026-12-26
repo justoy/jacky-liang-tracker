@@ -1342,5 +1342,41 @@
   "confidence": "high",
   "notes": "Older missed first statement. Congressional Record, Senate, December 18, 2026, page S6720, Accountability, explicitly attributes the remarks to Mr. CASSIDY. Primary full transcript inspected; he names Jacky Liang in remarks on violence, accountability and respect regardless of race.",
   "added": "2026-12-23"
+ },
+ {
+  "official_id": "M001229",
+  "name": "LaMonica McIver",
+  "date": "2026-12-24",
+  "platform": "News interview",
+  "url": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh",
+  "source_url": "https://www.foxnews.com/video/6410104421112",
+  "quote": "I think it's a horrible situation and truly praying for the gentleman's family for what happens to him. It's just honestly awful.",
+  "confidence": "medium",
+  "notes": "Fox News directly quotes McIver responding to questions about Liang's fatal beating. Article and companion video metadata are dated December 24; date records verified publication, not an independently established interview recording date. Article text inspected; no audiovisual inspection claimed.",
+  "added": "2026-12-26"
+ },
+ {
+  "official_id": "D000399",
+  "name": "Lloyd Doggett",
+  "date": "2026-12-24",
+  "platform": "News interview",
+  "url": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh",
+  "source_url": "https://www.foxnews.com/video/6410104421112",
+  "quote": "We had rallies even in my hometown of Austin, Texas, out of concern about Asian hate.",
+  "confidence": "medium",
+  "notes": "Fox News directly quotes Doggett calling Liang's killing a hate crime and a horrible incident, seeking prompt prosecution and justice, and mentioning Austin rallies. Article and companion video metadata are dated December 24; date records verified publication, not an independently established interview recording date. Article text inspected; no audiovisual inspection claimed.",
+  "added": "2026-12-26"
+ },
+ {
+  "official_id": "T000472",
+  "name": "Mark Takano",
+  "date": "2026-12-24",
+  "platform": "News interview",
+  "url": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh",
+  "source_url": "https://www.foxnews.com/video/6410104421112",
+  "quote": "That's going to be up to the federal prosecutors or the state prosecutors according to how hate crimes are defined",
+  "confidence": "medium",
+  "notes": "Fox News directly quotes Takano answering whether Liang's killing was a hate crime and discussing public safety; distinct from his recorded December 7 Facebook statement. Article and companion video metadata are dated December 24; date records verified publication, not an independently established interview recording date. Article text inspected; no audiovisual inspection claimed.",
+  "added": "2026-12-26"
  }
 ]
