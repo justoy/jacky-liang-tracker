@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-28T16:29:36+00:00",
+ "scanned_at": "2026-12-29T16:27:22+00:00",
  "officials_scanned": 587,
  "unreachable": [
   "gov-NY",
@@ -50,22 +50,6 @@
      "title": "Rep. Chu’s Statement on the Death of Jie Cai “Jacky” Liang",
      "link": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
      "found_on": "https://chu.house.gov/media-center/press-releases",
-     "already_recorded": true
-    }
-   ]
-  },
-  {
-   "id": "M000317",
-   "name": "Nicole Malliotakis",
-   "office": "Representative",
-   "state": "NY",
-   "pages_fetched": 2,
-   "hits": [
-    {
-     "level": "strong",
-     "title": "",
-     "link": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws",
-     "found_on": "https://malliotakis.house.gov/media/press-releases",
      "already_recorded": true
     }
    ]
