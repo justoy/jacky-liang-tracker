@@ -868,11 +868,11 @@
   "name": "Al Green",
   "date": "2026-12-12",
   "platform": "Bluesky",
-  "url": "https://bsky.app/profile/algreen.house.gov/post/3n4iepvrf4c2n",
+  "url": "https://bsky.app/profile/congalgreentexas.bsky.social/post/3n4iepvrf4c2n",
   "source_url": null,
   "quote": "On National Jacky Liang Day, we honor a hardworking father and immigrant fatally assaulted while returning home from work. Join Houston’s rally for justice, safety, and dignity for all today",
   "confidence": "high",
-  "notes": "CAPAC executive board; promoted Dec 12 Houston rally (Post Oak Blvd & Westheimer Rd).",
+  "notes": "CAPAC executive board; promoted Dec 12 Houston rally (Post Oak Blvd & Westheimer Rd). Link updated 2026-12-31 from https://bsky.app/profile/algreen.house.gov/post/3n4iepvrf4c2n after the old handle returned HTTP 400. Public identity resolution maps the old handle to did:plc:mqqonqjti5xtlvs76y2zjgok; the same post under that DID and current handle confirms author, date and wording.",
   "added": "2026-12-12"
  },
  {
